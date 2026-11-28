@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T14:21:03.645Z",
-      "gpt": "Ich frage die Verkäuferin nach einer passenden Jacke, sie reicht mir ein Regenschirm – „Damit Sie beim Ausprobieren nicht nass werden.“",
-      "qwen": "Der Verkäufer drückt mir das Handy in die Hand: „Hier, testen Sie ruhig, hiermit fliegt’s!“",
-      "archive": "Beim Schneider heißt es, die Hose sitze perfekt. Ich frage, ob das auch gilt, wenn ich mich bewege."
-    },
-    {
       "timestamp": "2026-11-22T14:26:03.062Z",
       "gpt": "Im Fundbüro fragt die Angestellte: „Haben Sie das Formular zum Verlust Ihres Geldbeutels ausgefüllt?“ Ich antworte: „Nein, das habe ich gleich im Portemonnaie gefunden.“",
       "qwen": "Ich habe den Fundbericht ausgefüllt. Der Beamte sagte: „Das Formular benötigen Sie für die Verlustanzeige.“",
@@ -300,6 +294,12 @@
       "gpt": "Ich klopfe beim Nachbarn an, weil die Heizung im Flur zu laut ist – er öffnet die Tür, schaltet den Thermostat aus und sagt: „Stille!“",
       "qwen": "Ich frage den Nachbarn, ob er die Party hört. Er schaltet den Fernseher auf lauter.",
       "archive": "Beim Hausmeister beschwere ich mich über die quietschende Haustür. Er sagt: „Dann weiß wenigstens jeder, wer zu spät kommt.“"
+    },
+    {
+      "timestamp": "2026-11-28T12:29:24.696Z",
+      "gpt": "Im Supermarkt fragt die Kassiererin: „Möchten Sie eine Tüte?“ Der Kunde lächelt: „Nur, wenn Sie mir den Wochenmarkt im Angebot zeigen.“",
+      "qwen": "Ich habe die Tomaten auf dem Wochenmarkt probiert. Sie schmeckten wie ein Supermarkt.",
+      "archive": "An der Gemüsetheke frage ich nach einer reifen Avocado. Der Verkäufer sagt: „Für heute oder für einen bestimmten Dienstag?“"
     }
   ]
 }
