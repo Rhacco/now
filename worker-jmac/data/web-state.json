@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T14:26:03.062Z",
-      "gpt": "Im Fundbüro fragt die Angestellte: „Haben Sie das Formular zum Verlust Ihres Geldbeutels ausgefüllt?“ Ich antworte: „Nein, das habe ich gleich im Portemonnaie gefunden.“",
-      "qwen": "Ich habe den Fundbericht ausgefüllt. Der Beamte sagte: „Das Formular benötigen Sie für die Verlustanzeige.“",
-      "archive": "Bei der Ummeldung fragt die Mitarbeiterin, seit wann ich dort wohne. „Seit gestern“, sage ich, und sie wirkt enttäuscht: „Dann sind Sie ja früh.“"
-    },
-    {
       "timestamp": "2026-11-22T14:31:03.592Z",
       "gpt": "Im Wartezimmer fragt die Krankenschwester: „Wie fühlen Sie sich?“ – „Wie ein Rezept, das nie ausgegeben wird.“",
       "qwen": "Im Wartezimmer fragt ein Patient: „Doktor, wie lange muss ich noch warten?“ Dr. Müller: „Drei Stunden.“",
@@ -300,6 +294,12 @@
       "gpt": "Im Supermarkt fragt die Kassiererin: „Möchten Sie eine Tüte?“ Der Kunde lächelt: „Nur, wenn Sie mir den Wochenmarkt im Angebot zeigen.“",
       "qwen": "Ich habe die Tomaten auf dem Wochenmarkt probiert. Sie schmeckten wie ein Supermarkt.",
       "archive": "An der Gemüsetheke frage ich nach einer reifen Avocado. Der Verkäufer sagt: „Für heute oder für einen bestimmten Dienstag?“"
+    },
+    {
+      "timestamp": "2026-11-28T20:29:47.722Z",
+      "gpt": "Der Paketbote klingelt, ich öffne die Tür und sage: „Ich habe ein Paket für Sie.“ Er schaut verwirrt: „Ich bin der Kundendienst.“",
+      "qwen": "Der Kurier fragt: „Ist jemand zu Hause?“\nIch rufe: „Nein, aber ich bin es.“",
+      "archive": "Die Hotline sagt: „Sie sind der Nächste.“ Ich traue mich inzwischen nicht mehr zu fragen, in welchem Monat."
     }
   ]
 }
