@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T14:35:58.909Z",
-      "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ Ich antworte: „Im Kursraum, weil ich endlich den Kurs „Wie überlebe ich Bewerbungen“ belege.“",
-      "qwen": "„Sprich mich du an, wir sind hier ganz locker!“ Sagte der Chef und wurde entlassen.",
-      "archive": "Die Stellenanzeige verspricht flache Hierarchien. Beim Gespräch sitzen trotzdem alle auf höheren Stühlen als ich."
-    },
-    {
       "timestamp": "2026-11-22T14:40:57.832Z",
       "gpt": "Im Zug fragt die Touristin nach dem nächsten Halt, der Reiseführer lächelt und sagt: „Nur noch fünf Minuten bis zum Ausgang.“",
       "qwen": "Wir wollten auf dem Campingplatz wild und frei schlafen. Der Nachbarnachbar meinte, das WC habe nur samstags Strom.",
@@ -300,6 +294,12 @@
       "gpt": "Ich mache Yoga, um mich zu entspannen, doch beim herabschauenden Hund entdeckt meine Katze die Decke und rollt sich wie ein Ball darauf.",
       "qwen": "Ich dachte, beim Yoga schmilzt der Stress. Stattdessen habe ich nur den Schweiß meiner Mitbewohner abgewischt.",
       "archive": "Im Fitnessstudio steht „Geräte bitte abwischen“. Der Mann neben mir wischt sein Handy ab und geht."
+    },
+    {
+      "timestamp": "2026-11-29T09:22:37.738Z",
+      "gpt": "Im Café fragt die Kellnerin: „Möchten Sie lieber einen Cappuccino oder einen Espresso?“ Der Kunde meint: „Einen Kaffee, bitte – ich bin gerade im Restaurant.“",
+      "qwen": "Ich bestellte im Restaurant: „Das Schnitzel ohne Panade.“\nDie Köchin schaute mich an: „Dann ist es ein Fleischstück.“",
+      "archive": "In der Pizzeria sagt mein Freund, er sei satt. Als der Kellner die Reste einpacken will, zieht mein Freund den Karton wortlos zu sich."
     }
   ]
 }
