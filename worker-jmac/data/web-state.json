@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T14:31:03.592Z",
-      "gpt": "Im Wartezimmer fragt die Krankenschwester: „Wie fühlen Sie sich?“ – „Wie ein Rezept, das nie ausgegeben wird.“",
-      "qwen": "Im Wartezimmer fragt ein Patient: „Doktor, wie lange muss ich noch warten?“ Dr. Müller: „Drei Stunden.“",
-      "archive": "Beim Arzt frage ich, warum ich so lange warten musste. Er sagt: „Ich möchte mir für jeden Patienten Zeit nehmen“, und schaut auf die Uhr."
-    },
-    {
       "timestamp": "2026-11-22T14:35:58.909Z",
       "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ Ich antworte: „Im Kursraum, weil ich endlich den Kurs „Wie überlebe ich Bewerbungen“ belege.“",
       "qwen": "„Sprich mich du an, wir sind hier ganz locker!“ Sagte der Chef und wurde entlassen.",
@@ -300,6 +294,12 @@
       "gpt": "Der Paketbote klingelt, ich öffne die Tür und sage: „Ich habe ein Paket für Sie.“ Er schaut verwirrt: „Ich bin der Kundendienst.“",
       "qwen": "Der Kurier fragt: „Ist jemand zu Hause?“\nIch rufe: „Nein, aber ich bin es.“",
       "archive": "Die Hotline sagt: „Sie sind der Nächste.“ Ich traue mich inzwischen nicht mehr zu fragen, in welchem Monat."
+    },
+    {
+      "timestamp": "2026-11-29T01:33:36.128Z",
+      "gpt": "Ich mache Yoga, um mich zu entspannen, doch beim herabschauenden Hund entdeckt meine Katze die Decke und rollt sich wie ein Ball darauf.",
+      "qwen": "Ich dachte, beim Yoga schmilzt der Stress. Stattdessen habe ich nur den Schweiß meiner Mitbewohner abgewischt.",
+      "archive": "Im Fitnessstudio steht „Geräte bitte abwischen“. Der Mann neben mir wischt sein Handy ab und geht."
     }
   ]
 }
