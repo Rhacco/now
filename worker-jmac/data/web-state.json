@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T14:56:07.429Z",
-      "gpt": "Ich packte den Staubsauger ein, weil ich dachte, er braucht eine Reise – jetzt hat er nur noch Staub im Koffer.",
-      "qwen": "Wir haben beim Umzug drei Kisten mit unleserlichem Klebeband gefunden. Ich frage mich nur, wer das von uns ist.",
-      "archive": "Beim Schrankaufbau steht „Montage durch zwei Personen“. Mein Nachbar kommt rüber, und jetzt verstehen wir die Anleitung zu zweit nicht."
-    },
-    {
       "timestamp": "2026-11-22T15:00:59.533Z",
       "gpt": "Im Supermarkt fragt ich nach Bio‑Eiern, die Verkäuferin lächelt und reicht mir ein Glas Eier. Auf dem Wochenmarkt kaufe ich ein Ei, das noch pfeift.",
       "qwen": "Der Supermarkt sagt: „Alles auf Vorrat.“\nDer Wochenmarkt: „Heute frisch, morgen weg.“",
@@ -300,6 +294,12 @@
       "gpt": "Im Bus fragt der Fahrgast: „Ist das hier die Linie 7?“ Der Fahrer lächelt: „Nein, das ist nur mein wöchentlicher Fitness‑Marathon.“",
       "qwen": "Ich dränge mich in den vollen Bus, um den letzten Sitzplatz zu ergattern. Der Fahrer schaut mich an: „Herr, das ist ein Kindersitz.“",
       "archive": "Im Parkhaus fotografiere ich die Nummer meines Stellplatzes. Beim Suchen merke ich, dass ich die Nummer des Parkhauses fotografiert habe."
+    },
+    {
+      "timestamp": "2026-11-30T21:11:22.815Z",
+      "gpt": "Im Museum fragt die Bibliothekarin: „Darf ich das Bild ausleihen?“ Der Kurator antwortet: „Nur, wenn Sie es zurückschreiben.“",
+      "qwen": "Im Museum fragte ich: „Darf ich hier essen?“ Der Wächter nickte streng. Ich biss in den Marmorbalken.",
+      "archive": "In der Bibliothek lasse ich aus Versehen ein Buch fallen. So viel Aufmerksamkeit habe ich mit Literatur noch nie bekommen."
     }
   ]
 }
