@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T14:51:07.924Z",
-      "gpt": "Im Meeting fragt der Chef: „Wie steht es mit den Deadlines?“ – Der Praktikant zeigt auf den Kalender: „Hier steht ‚Deadline‘, aber das ist nur das Wort für das Mittagessen.“",
-      "qwen": "Der Chef fragte, warum ich heute schon gehe. Ich erklärte, dass ich um acht Uhr Besprechung habe.",
-      "archive": "Im Büro steht seit Montag „Bitte Geschirr selbst spülen“. Heute hängt darunter: „Gilt das auch für die Tasse vom Chef?“"
-    },
-    {
       "timestamp": "2026-11-22T14:56:07.429Z",
       "gpt": "Ich packte den Staubsauger ein, weil ich dachte, er braucht eine Reise – jetzt hat er nur noch Staub im Koffer.",
       "qwen": "Wir haben beim Umzug drei Kisten mit unleserlichem Klebeband gefunden. Ich frage mich nur, wer das von uns ist.",
@@ -300,6 +294,12 @@
       "gpt": "Im Supermarkt fragt die Kundin nach glutenfreiem Brot, die Verkäuferin reicht ihr ein Blatt Papier und sagt: „Hier ist das Rezept.“",
       "qwen": "Im Laden frag ich: „Haben Sie das in rot?“\nEr antwortet: „Ja, aber nur mit Service.“",
       "archive": "Im Möbelgeschäft steht „Einfache Selbstmontage“. Als die Kassiererin den Aufbauservice anbietet, bin ich plötzlich sehr offen für Weiterbildung."
+    },
+    {
+      "timestamp": "2026-11-30T07:58:33.194Z",
+      "gpt": "Im Bus fragt der Fahrgast: „Ist das hier die Linie 7?“ Der Fahrer lächelt: „Nein, das ist nur mein wöchentlicher Fitness‑Marathon.“",
+      "qwen": "Ich dränge mich in den vollen Bus, um den letzten Sitzplatz zu ergattern. Der Fahrer schaut mich an: „Herr, das ist ein Kindersitz.“",
+      "archive": "Im Parkhaus fotografiere ich die Nummer meines Stellplatzes. Beim Suchen merke ich, dass ich die Nummer des Parkhauses fotografiert habe."
     }
   ]
 }
