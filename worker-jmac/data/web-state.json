@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T15:06:06.209Z",
-      "gpt": "Im Yoga-Kurs fragt die Lehrerin: „Wer kann die Katze strecken?“ – Der Hund neben mir bellt begeistert und legt sich hin.",
-      "qwen": "Ich streckte mich beim Yoga so intensiv, dass mir der Puls wegging. Der Trainer lobte meine unübertroffene Tiefenentspannung.",
-      "archive": "Beim Schwimmen überholt mich eine Frau dreimal. Als ich mich entschuldige, sagt sie: „Macht nichts, Sie sind meine Pausenmarkierung.“"
-    },
-    {
       "timestamp": "2026-11-22T15:11:05.194Z",
       "gpt": "Ich wollte im Museum ein Buch ausleihen, aber der Bibliothekar meinte, das sei ein Film, und das Kino schickte mich zurück.",
       "qwen": "Im Museum fragte ich nach dem Ausgang. Die Wächterin zeigte streng auf die Wand: „Hier nur staunen, nicht gehen.“",
@@ -300,6 +294,12 @@
       "gpt": "Ich wollte beim Kochen das Rezept per App öffnen, doch das Handy schlug Alarm: „Achtung, du hast das Wasser schon zum Kochen gebracht!“",
       "qwen": "Smartphone: „Ladevorgang zu 91 % abgeschlossen.“\nIch: „Und die letzten neun?“",
       "archive": "Mein Handy zeigt die Bildschirmzeit von gestern an. Ich halte die Zahl für falsch und überprüfe sie zwanzig Minuten lang."
+    },
+    {
+      "timestamp": "2026-12-02T07:41:42.591Z",
+      "gpt": "Erst beim Yoga versucht er, die Katze zu strecken – sie liegt nur faul da und schnurrt.",
+      "qwen": "Ich ging eine Stunde meditieren.\nAuf dem Laufband.",
+      "archive": "Beim Fitnesskurs sollen wir in unserem eigenen Tempo trainieren. Jetzt steht die Trainerin neben mir und fragt, ob ich überhaupt angefangen habe."
     }
   ]
 }
