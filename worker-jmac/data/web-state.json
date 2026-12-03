@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T15:11:05.194Z",
-      "gpt": "Ich wollte im Museum ein Buch ausleihen, aber der Bibliothekar meinte, das sei ein Film, und das Kino schickte mich zurück.",
-      "qwen": "Im Museum fragte ich nach dem Ausgang. Die Wächterin zeigte streng auf die Wand: „Hier nur staunen, nicht gehen.“",
-      "archive": "Im Kino klingelt hinter mir ein Handy. Sein Besitzer zischt „Ruhe“ hinein, und plötzlich gilt die Beschwerde im ganzen Saal ihm."
-    },
-    {
       "timestamp": "2026-11-22T15:16:05.036Z",
       "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich: „Im Home‑Office, weil ich dann endlich die Weiterbildung „Kaffeemaschine bedienen“ abgeschlossen habe.“",
       "qwen": "Ich fragte nach Weiterbildungsmöglichkeiten.\n\nDer Chef meinte: „Du lernen heute Kasse abräumen.“",
@@ -300,6 +294,12 @@
       "gpt": "Erst beim Yoga versucht er, die Katze zu strecken – sie liegt nur faul da und schnurrt.",
       "qwen": "Ich ging eine Stunde meditieren.\nAuf dem Laufband.",
       "archive": "Beim Fitnesskurs sollen wir in unserem eigenen Tempo trainieren. Jetzt steht die Trainerin neben mir und fragt, ob ich überhaupt angefangen habe."
+    },
+    {
+      "timestamp": "2026-12-03T09:27:31.532Z",
+      "gpt": "Ich bestelle im Café einen Cappuccino, doch die Barista fragt: „Möchten Sie dazu einen Kochkurs?“ Ich antworte: „Nur, wenn er gratis ist.“",
+      "qwen": "Im Café fragte ich: „Ist das hier hausgemacht?“ Der Kellner seufzte: „Ja, vom Hauspapa.“",
+      "archive": "Die Kellnerin fragt, ob ich noch einen Kaffee möchte. Ich sage nein, dann kommt die Rechnung und plötzlich brauche ich doch einen."
     }
   ]
 }
