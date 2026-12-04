@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T15:16:05.036Z",
-      "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich: „Im Home‑Office, weil ich dann endlich die Weiterbildung „Kaffeemaschine bedienen“ abgeschlossen habe.“",
-      "qwen": "Ich fragte nach Weiterbildungsmöglichkeiten.\n\nDer Chef meinte: „Du lernen heute Kasse abräumen.“",
-      "archive": "Die Personalchefin fragt nach meinen Schwächen. Ich sage: „Ich nehme Fragen manchmal zu wörtlich“, und bitte sie um ein Beispiel."
-    },
-    {
       "timestamp": "2026-11-22T15:20:56.860Z",
       "gpt": "Im Fundbüro fragt die Angestellte: „Haben Sie das Formular 42‑B ausgefüllt?“ Der Mann: „Nein, ich habe nur das Geldbeutel‑Formular gefunden.“",
       "qwen": "Fundbüro: „Hinweis: Fundbüro am Dienstag geschlossen.“\nIch: „Aber das Schild sagt, heute ist Freitag!“",
@@ -300,6 +294,12 @@
       "gpt": "Ich bestelle im Café einen Cappuccino, doch die Barista fragt: „Möchten Sie dazu einen Kochkurs?“ Ich antworte: „Nur, wenn er gratis ist.“",
       "qwen": "Im Café fragte ich: „Ist das hier hausgemacht?“ Der Kellner seufzte: „Ja, vom Hauspapa.“",
       "archive": "Die Kellnerin fragt, ob ich noch einen Kaffee möchte. Ich sage nein, dann kommt die Rechnung und plötzlich brauche ich doch einen."
+    },
+    {
+      "timestamp": "2026-12-04T06:59:20.947Z",
+      "gpt": "Im Café bestellt ich einen Cappuccino, doch die Barista fragt: „Möchten Sie Milch oder Sahne?“ – Ich: „Nein, ich will nur den Schaum, weil ich ein Wolkenfischer bin.“",
+      "qwen": "Ich fragte im Restaurant: „Ist das Schnitzel echt?“\n„Ja,“ sagte der Kellner. „Deswegen schmeckt's auch so.“",
+      "archive": "Im Café bestelle ich den kleinsten Kaffee. Der Barista stellt drei Becher hin und zeigt auf den mittleren."
     }
   ]
 }
