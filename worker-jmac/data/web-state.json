@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T15:40:58.998Z",
-      "gpt": "Im Supermarkt fragt die Kassiererin: „Möchten Sie eine Tüte?“ Auf dem Wochenmarkt sagt die Kundin: „Nur, wenn Sie das Gemüse einpacken.“",
-      "qwen": "Ich fragte: „Warum sind die Pommes hier so teuer?“\nDie Verkäuferin seufzte: „Weil der Bauer sie selbst gegessen hat.“",
-      "archive": "An der Kasse winkt mich eine Frau vor, weil ich nur zwei Artikel habe. Als ich einen dritten finde, sieht sie mich an wie einen Betrüger."
-    },
-    {
       "timestamp": "2026-11-22T15:45:57.581Z",
       "gpt": "Ich frage den Verkäufer nach einem passenden Hut, er reicht mir eine Packung Zahnpasta – „Damit Ihr Kopf immer frisch bleibt.“",
       "qwen": "Ich fragte im Schuhladen nach der Beratung für meine frisch bestellten Sneaker. Der Verkäufer zeigte auf den Spiegel: „Da sehen Sie sie.“",
@@ -300,6 +294,12 @@
       "gpt": "Im Museum fragt die Bibliothekarin: „Darf ich den Film hier ausleihen?“ Der Kurator lächelt: „Nur, wenn Sie das Skript zurückgeben.“",
       "qwen": "Im Museum wurde ich fürs Flüstern rausgeschmissen,\nim Kino fürs Reden,\nin der Bibliothek aber fürs Schweigen.",
       "archive": "In der Bibliothek fragt mich eine Frau, ob der Stuhl neben mir frei ist. Ich nicke, und sie trägt ihn weg."
+    },
+    {
+      "timestamp": "2026-12-05T21:07:21.469Z",
+      "gpt": "Mama ruft: „Wer hat das letzte Stück Kuchen genommen?“ – Der Hund bellt: „Ich habe nur den Teller geklaut, den Kuchen habe ich nicht gekostet.“",
+      "qwen": "Meine Frau schimpft immer: „Essen wird hier nicht mit der Hand gegessen!“\nAlso benutzte ich endlich die Gabel.",
+      "archive": "Beim Spieleabend erklärt meine Schwester die Regeln. Sobald sie verliert, kommt eine Regel dazu, die sie leider vergessen hatte."
     }
   ]
 }
