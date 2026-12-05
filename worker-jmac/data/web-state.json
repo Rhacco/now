@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T15:31:06.790Z",
-      "gpt": "Im Zug drückte ich den Notrufknopf, weil das WLAN ausfiel – die Durchsage kam: „Bitte bleiben Sie sitzen, wir suchen das Signal.“",
-      "qwen": "Ich fahre Bahn, Bus, Taxi und Auto. Der Kofferraum ist voll.",
-      "archive": "Im Bus fragt der Fahrer, ob noch jemand aussteigen will. Alle schweigen, und an der nächsten Haltestelle beschweren sich drei Leute."
-    },
-    {
       "timestamp": "2026-11-22T15:36:07.163Z",
       "gpt": "Mama fragt: „Warum hast du die Socke im Kühlschrank?“  \nIch: „Sie wollte endlich mal kaltgestellt werden.“",
       "qwen": "„Vater, warum bist du so laut?“\n„Weil dein Großvater noch im Ohr liegt.“",
@@ -300,6 +294,12 @@
       "gpt": "Mama ruft: „Kinder, macht das Licht aus!“ – Ich schalte den Schalter, doch das Haus bleibt dunkel, weil wir im Keller wohnen.",
       "qwen": "Die Oma fragt, wer das Ei gekocht hat.\n„Ich“, sage ich.\nDann fragt sie: „Und wer hat es gefunden?“",
       "archive": "Mein Bruder sagt, er sei der unkomplizierteste Mensch der Familie. Er hat dafür eigens ein Familientreffen einberufen."
+    },
+    {
+      "timestamp": "2026-12-05T03:53:56.991Z",
+      "gpt": "Im Zug zum Strand fragt ich die Mitreisende, ob sie das Wetter checken kann – sie zeigt auf das Fenster und sagt: „Da ist schon Sonne.“",
+      "qwen": "Auf dem Berggipfel atme ich tief ein. Mein Freund fragt: „Warum so schwer?“",
+      "archive": "An der Hotelrezeption fragt man, ob wir Meerblick möchten. Mein Partner sagt: „Nein danke, das Meer haben wir gestern schon gesehen.“"
     }
   ]
 }
