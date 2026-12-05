@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T15:36:07.163Z",
-      "gpt": "Mama fragt: „Warum hast du die Socke im Kühlschrank?“  \nIch: „Sie wollte endlich mal kaltgestellt werden.“",
-      "qwen": "„Vater, warum bist du so laut?“\n„Weil dein Großvater noch im Ohr liegt.“",
-      "archive": "Zu Hause teilen wir uns die Hausarbeit gerecht. Ich mache die Liste, mein Partner erklärt, warum sie ungerecht ist."
-    },
-    {
       "timestamp": "2026-11-22T15:40:58.998Z",
       "gpt": "Im Supermarkt fragt die Kassiererin: „Möchten Sie eine Tüte?“ Auf dem Wochenmarkt sagt die Kundin: „Nur, wenn Sie das Gemüse einpacken.“",
       "qwen": "Ich fragte: „Warum sind die Pommes hier so teuer?“\nDie Verkäuferin seufzte: „Weil der Bauer sie selbst gegessen hat.“",
@@ -300,6 +294,12 @@
       "gpt": "Im Zug zum Strand fragt ich die Mitreisende, ob sie das Wetter checken kann – sie zeigt auf das Fenster und sagt: „Da ist schon Sonne.“",
       "qwen": "Auf dem Berggipfel atme ich tief ein. Mein Freund fragt: „Warum so schwer?“",
       "archive": "An der Hotelrezeption fragt man, ob wir Meerblick möchten. Mein Partner sagt: „Nein danke, das Meer haben wir gestern schon gesehen.“"
+    },
+    {
+      "timestamp": "2026-12-05T12:54:22.421Z",
+      "gpt": "Im Museum fragt die Bibliothekarin: „Darf ich den Film hier ausleihen?“ Der Kurator lächelt: „Nur, wenn Sie das Skript zurückgeben.“",
+      "qwen": "Im Museum wurde ich fürs Flüstern rausgeschmissen,\nim Kino fürs Reden,\nin der Bibliothek aber fürs Schweigen.",
+      "archive": "In der Bibliothek fragt mich eine Frau, ob der Stuhl neben mir frei ist. Ich nicke, und sie trägt ihn weg."
     }
   ]
 }
