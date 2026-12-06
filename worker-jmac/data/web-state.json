@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T15:51:00.391Z",
-      "gpt": "Im Zug zum Strand fragt die Frau: „Ist das hier unser Ticket?“ Der Schaffner lächelt: „Nein, das ist Ihr Koffer.“",
-      "qwen": "Beim Strandurlaub habe ich den ganzen Tag nur auf die Wellen geschaut. Die Wellen haben mich nicht angeschaut.",
-      "archive": "Bei der Stadtführung läuft mein Freund begeistert voraus. Nach einer Weile bittet ihn der Stadtführer, uns doch bitte nicht zu verlieren."
-    },
-    {
       "timestamp": "2026-11-22T15:55:59.141Z",
       "gpt": "Im Museum fragt die Bibliothekarin: „Kann ich das Bild ausleihen?“ Der Besucher lächelt: „Nur, wenn du Popcorn dafür mitbringst.“",
       "qwen": "Im Museum fragte ich nach dem Ausgang. Die Aufseherin deutete auf die Wand: „Und wieder sind Sie hier.“",
@@ -300,6 +294,12 @@
       "gpt": "Im Zug vergleicht der Pendler seine Verspätungen mit dem Bus, das Taxi mit dem Auto – bis er merkt, dass er nur im Stau steht.",
       "qwen": "Ich warte seit einer Stunde auf den Bus. Der Fahrer winkt mich fröhlich ein, während er mir erklärt: „Der fährt erst morgen um acht.“",
       "archive": "Beim Einsteigen fragt der Busfahrer nach meinem Ticket. Er sagt: „Der ist für morgen“, und ich bin beeindruckt von meiner Pünktlichkeit."
+    },
+    {
+      "timestamp": "2026-12-06T10:36:28.753Z",
+      "gpt": "Im Fundbüro fragt die Angestellte: „Haben Sie das Formular ausgefüllt?“ Der Besucher zeigt ihr sein Handy: „Ich habe das Formular gerade per App verloren.“",
+      "qwen": "Ich habe die Fundsache gemeldet, doch der Beamte verlangt nun das Formular 7b in dreifacher Ausfertigung in Blau.",
+      "archive": "Für die Anmeldung verlangt das Amt eine Bestätigung des Vermieters. Er schreibt: „Ja, sie wohnt hier, und die Heizung ist immer noch kaputt.“"
     }
   ]
 }
