@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T15:45:57.581Z",
-      "gpt": "Ich frage den Verkäufer nach einem passenden Hut, er reicht mir eine Packung Zahnpasta – „Damit Ihr Kopf immer frisch bleibt.“",
-      "qwen": "Ich fragte im Schuhladen nach der Beratung für meine frisch bestellten Sneaker. Der Verkäufer zeigte auf den Spiegel: „Da sehen Sie sie.“",
-      "archive": "Im Möbelhaus fragt der Verkäufer, ob ich etwas Bestimmtes suche. „Ja, den Ausgang“, sage ich, und er nickt verständnisvoll."
-    },
-    {
       "timestamp": "2026-11-22T15:51:00.391Z",
       "gpt": "Im Zug zum Strand fragt die Frau: „Ist das hier unser Ticket?“ Der Schaffner lächelt: „Nein, das ist Ihr Koffer.“",
       "qwen": "Beim Strandurlaub habe ich den ganzen Tag nur auf die Wellen geschaut. Die Wellen haben mich nicht angeschaut.",
@@ -300,6 +294,12 @@
       "gpt": "Mama ruft: „Wer hat das letzte Stück Kuchen genommen?“ – Der Hund bellt: „Ich habe nur den Teller geklaut, den Kuchen habe ich nicht gekostet.“",
       "qwen": "Meine Frau schimpft immer: „Essen wird hier nicht mit der Hand gegessen!“\nAlso benutzte ich endlich die Gabel.",
       "archive": "Beim Spieleabend erklärt meine Schwester die Regeln. Sobald sie verliert, kommt eine Regel dazu, die sie leider vergessen hatte."
+    },
+    {
+      "timestamp": "2026-12-06T02:18:32.017Z",
+      "gpt": "Im Zug vergleicht der Pendler seine Verspätungen mit dem Bus, das Taxi mit dem Auto – bis er merkt, dass er nur im Stau steht.",
+      "qwen": "Ich warte seit einer Stunde auf den Bus. Der Fahrer winkt mich fröhlich ein, während er mir erklärt: „Der fährt erst morgen um acht.“",
+      "archive": "Beim Einsteigen fragt der Busfahrer nach meinem Ticket. Er sagt: „Der ist für morgen“, und ich bin beeindruckt von meiner Pünktlichkeit."
     }
   ]
 }
