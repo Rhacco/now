@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T16:05:58.119Z",
-      "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ Ich antworte: „Im Weiterbildungsraum, weil ich dann endlich Ihre E‑Mails verstehen kann.“",
-      "qwen": "Nur weil ich mich für den Kurs „Kommunikation“ angemeldet habe, heißt das noch lange nicht, dass ich jetzt auch zuhören kann.",
-      "archive": "Im Vorstellungsgespräch fragt man, ob ich gut mit Kritik umgehen kann. „Grundsätzlich ja“, sage ich, „solange wir vorher über die Formulierung sprechen.“"
-    },
-    {
       "timestamp": "2026-11-22T16:11:05.798Z",
       "gpt": "Im Meeting fragt der Chef, wer das Projekt endlich abschließen will. Ich melde mich – und bekomme sofort den Auftrag, das Protokoll zu schreiben.",
       "qwen": "Der Chef fragt, wo ich heute bleibe, obwohl ich seit Oktober im Homeoffice bin.",
@@ -300,6 +294,12 @@
       "gpt": "Ich füllte das Fundbüro-Formular aus, doch das verlorene Formular blieb im Tresor – jetzt sucht die Behörde nach dem Formular, das nie existierte.",
       "qwen": "Ich habe den Schlüssel im Fundbüro abgegeben. Jetzt brauche ich die Empfangsbestätigung, um ihn zu holen.",
       "archive": "Am Schalter heißt es: „Das geht nur mit Termin.“ Ich frage nach einem Termin, und die Mitarbeiterin sagt: „Dafür sind Sie hier falsch.“"
+    },
+    {
+      "timestamp": "2026-12-07T09:05:47.750Z",
+      "gpt": "Ich frage im Elektrofachmarkt nach einer energiesparenden Glühbirne, der Verkäufer meint: „Klar, die haben wir im Sonderangebot – 100 Euro, weil sie nie leuchtet.“",
+      "qwen": "Im Supermarkt fragt mich die Kassiererin: „Kartonnierbeutel?“ Ich sage: „Nein, ich bin kein Kartonnier.“",
+      "archive": "Der Uhrmacher fragt, seit wann meine Uhr stehen geblieben ist. Ich sage: „Genau das wollte ich von Ihnen wissen.“"
     }
   ]
 }
