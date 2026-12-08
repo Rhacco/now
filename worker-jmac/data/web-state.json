@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T16:21:06.217Z",
-      "gpt": "Ich füllte das Formular im Fundbüro aus, doch das Personal fragte: „Wie lautet Ihre Lieblingsfarbe?“ – Ich sagte Blau, und sie gaben mir mein verlorenes Handy zurück.",
-      "qwen": "Ich habe die Fundanzeige ausgefüllt, aber das Formular verlangt eine Beschreibung des Fundes.\nIch habe es verloren.",
-      "archive": "Für meinen neuen Ausweis soll ich unterschreiben wie auf dem alten. Ich sage: „Damals hatte ich noch Hoffnung auf eine schöne Unterschrift.“"
-    },
-    {
       "timestamp": "2026-11-22T16:26:02.821Z",
       "gpt": "Ich packe die Kiste mit alten Socken und finde darin ein Sparschwein – das war das einzige Geld, das ich beim Ausmisten noch hatte.",
       "qwen": "Die alte Schublade war voll mit kaputten Kabeln. Beim Ausmisten fiel mir das erste funktionierende Handy seit 1998 in die Hand.",
@@ -300,6 +294,12 @@
       "gpt": "Ich packe den alten Toaster ein, weil ich beim Ausmisten nichts wegwerfen will, das noch „aufgeheizt“ ist.",
       "qwen": "Ich habe beim Ausmisten eine Kiste voller alter Rechnungen gefunden.\nDann habe ich sie weggeworfen, damit sie mich nicht mehr ärgern.",
       "archive": "Vor dem Umzug frage ich, wie viele Kartons wir brauchen. Mein Partner sagt: „Kommt darauf an, ob du deine Hobbys mitnehmen willst.“"
+    },
+    {
+      "timestamp": "2026-12-08T20:02:13.023Z",
+      "gpt": "Im Museum fragt die Bibliothekarin: „Kann ich das Gemälde ausleihen?“ Der Kurator antwortet: „Nur, wenn Sie es zurück ins Regal stellen.“",
+      "qwen": "In der Bibliothek flüstert man, im Kino klopft man, im Museum starrt man.",
+      "archive": "Beim Zurückgeben eines Buchs sagt die Bibliothekarin, ich sei drei Wochen zu spät. Ich sage: „Das Ende hat sich wirklich gezogen.“"
     }
   ]
 }
