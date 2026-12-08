@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T16:15:58.836Z",
-      "gpt": "Mama fragt: „Warum hast du die Waschmaschine ausgeräumt?“ – Ich wollte endlich mal sehen, ob sie auch ohne meine Socken läuft.",
-      "qwen": "Mama fragt: „Wer hat das Erdbeerbrot gegessen?“ Die Stille im Haus ist gnadenlos.",
-      "archive": "Mein Partner wollte eine Überraschung zum Geburtstag. Jetzt ist er überrascht, wie viel Hilfe ich bei der Vorbereitung von ihm brauche."
-    },
-    {
       "timestamp": "2026-11-22T16:21:06.217Z",
       "gpt": "Ich füllte das Formular im Fundbüro aus, doch das Personal fragte: „Wie lautet Ihre Lieblingsfarbe?“ – Ich sagte Blau, und sie gaben mir mein verlorenes Handy zurück.",
       "qwen": "Ich habe die Fundanzeige ausgefüllt, aber das Formular verlangt eine Beschreibung des Fundes.\nIch habe es verloren.",
@@ -300,6 +294,12 @@
       "gpt": "Im Meeting fragt der Chef: „Wer hat die Präsentation fertig?“ Ich hebe die Hand, zeige auf den leeren Projektor und sage: „Ich habe sie gerade abgeschaltet.“",
       "qwen": "Am Montag steht „Retrospektive“ auf dem Plan.\nIch warte noch auf meine eigene Vergangenheit.",
       "archive": "Für das Teamfoto sollten alle natürlich wirken. Niemand wusste, wie man das macht, solange der Chef zusieht."
+    },
+    {
+      "timestamp": "2026-12-08T07:55:04.061Z",
+      "gpt": "Ich packe den alten Toaster ein, weil ich beim Ausmisten nichts wegwerfen will, das noch „aufgeheizt“ ist.",
+      "qwen": "Ich habe beim Ausmisten eine Kiste voller alter Rechnungen gefunden.\nDann habe ich sie weggeworfen, damit sie mich nicht mehr ärgern.",
+      "archive": "Vor dem Umzug frage ich, wie viele Kartons wir brauchen. Mein Partner sagt: „Kommt darauf an, ob du deine Hobbys mitnehmen willst.“"
     }
   ]
 }
