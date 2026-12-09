@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T16:31:07.229Z",
-      "gpt": "Im Café fragt die Kellnerin: „Möchten Sie Ihren Kaffee mit Zucker?“ Ich antworte: „Nein, ich will ihn nur kurz aufwärmen.“",
-      "qwen": "Kellner: „Mitnehmen oder hier essen?“\nIch: „Ich hatte es schon mit genommen beim Hereinkommen.“",
-      "archive": "Beim Familienessen frage ich, ob das Rezept neu ist. Alle fragen gleichzeitig: „Warum?“"
-    },
-    {
       "timestamp": "2026-11-22T16:36:04.884Z",
       "gpt": "Im Zug fragt die Touristin nach dem besten Ausflugsziel, die Durchsage antwortet: „Bitte halten Sie sich ans Gurtzeug, wir landen gleich.“",
       "qwen": "Auf dem Campingplatz fragte ich: „Haben Sie WLAN?“\nNein, aber die Stille ist kostenlos und unendlich.",
@@ -300,6 +294,12 @@
       "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich: „Im Seminarraum, weil ich endlich lerne, Fragen zu beantworten.“",
       "qwen": "Ich erzählte im Vorstellungsgespräch stolz von meiner Weiterbildung in Projektmanagement. „Dafür suchen wir keinen Ingenieur, sondern einen Praktikanten.“",
       "archive": "Im Seminar über aktives Zuhören fragt die Dozentin nach einem Freiwilligen. Alle schauen demonstrativ interessiert auf ihre Unterlagen."
+    },
+    {
+      "timestamp": "2026-12-09T18:30:00.841Z",
+      "gpt": "Ich öffne die Wetter‑App, weil ich Regen vermeiden will, und sehe sofort: „Achtung, Sturmwarnung – bitte Fenster schließen.“ Ich schaue nach draußen – es regnet drinnen.",
+      "qwen": "Mein Handy hat sich geweigert, das Passwort zu akzeptieren. Es meinte, ich hätte zu oft „richtig“ tippen mussen.",
+      "archive": "Die App fragt, ob sie mir Benachrichtigungen schicken darf. Ich tippe „Nein“, und fünf Minuten später fragt sie noch einmal."
     }
   ]
 }
