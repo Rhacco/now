@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T16:26:02.821Z",
-      "gpt": "Ich packe die Kiste mit alten Socken und finde darin ein Sparschwein – das war das einzige Geld, das ich beim Ausmisten noch hatte.",
-      "qwen": "Die alte Schublade war voll mit kaputten Kabeln. Beim Ausmisten fiel mir das erste funktionierende Handy seit 1998 in die Hand.",
-      "archive": "Der Wäschekorb ist endlich leer. Leider piept in genau diesem Moment die Waschmaschine."
-    },
-    {
       "timestamp": "2026-11-22T16:31:07.229Z",
       "gpt": "Im Café fragt die Kellnerin: „Möchten Sie Ihren Kaffee mit Zucker?“ Ich antworte: „Nein, ich will ihn nur kurz aufwärmen.“",
       "qwen": "Kellner: „Mitnehmen oder hier essen?“\nIch: „Ich hatte es schon mit genommen beim Hereinkommen.“",
@@ -300,6 +294,12 @@
       "gpt": "Im Museum fragt die Bibliothekarin: „Kann ich das Gemälde ausleihen?“ Der Kurator antwortet: „Nur, wenn Sie es zurück ins Regal stellen.“",
       "qwen": "In der Bibliothek flüstert man, im Kino klopft man, im Museum starrt man.",
       "archive": "Beim Zurückgeben eines Buchs sagt die Bibliothekarin, ich sei drei Wochen zu spät. Ich sage: „Das Ende hat sich wirklich gezogen.“"
+    },
+    {
+      "timestamp": "2026-12-09T04:43:08.308Z",
+      "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich: „Im Seminarraum, weil ich endlich lerne, Fragen zu beantworten.“",
+      "qwen": "Ich erzählte im Vorstellungsgespräch stolz von meiner Weiterbildung in Projektmanagement. „Dafür suchen wir keinen Ingenieur, sondern einen Praktikanten.“",
+      "archive": "Im Seminar über aktives Zuhören fragt die Dozentin nach einem Freiwilligen. Alle schauen demonstrativ interessiert auf ihre Unterlagen."
     }
   ]
 }
