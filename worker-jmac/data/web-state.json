@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T16:36:04.884Z",
-      "gpt": "Im Zug fragt die Touristin nach dem besten Ausflugsziel, die Durchsage antwortet: „Bitte halten Sie sich ans Gurtzeug, wir landen gleich.“",
-      "qwen": "Auf dem Campingplatz fragte ich: „Haben Sie WLAN?“\nNein, aber die Stille ist kostenlos und unendlich.",
-      "archive": "Beim Camping sagt mein Freund, wir wollten zurück zur Natur. Als Erstes packt er eine Mehrfachsteckdose aus."
-    },
-    {
       "timestamp": "2026-11-22T16:41:06.898Z",
       "gpt": "Ich mache Yoga, um Stress abzubauen – dann stolpere ich über meine Yogamatte und finde endlich Ruhe, weil ich nicht mehr laufen muss.",
       "qwen": "Ich bin gerade beim Yoga so tief in die Meditation versunken, dass ich mein Handy mit dem Kopf zerschlagen habe.",
@@ -300,6 +294,12 @@
       "gpt": "Ich öffne die Wetter‑App, weil ich Regen vermeiden will, und sehe sofort: „Achtung, Sturmwarnung – bitte Fenster schließen.“ Ich schaue nach draußen – es regnet drinnen.",
       "qwen": "Mein Handy hat sich geweigert, das Passwort zu akzeptieren. Es meinte, ich hätte zu oft „richtig“ tippen mussen.",
       "archive": "Die App fragt, ob sie mir Benachrichtigungen schicken darf. Ich tippe „Nein“, und fünf Minuten später fragt sie noch einmal."
+    },
+    {
+      "timestamp": "2026-12-10T07:51:59.490Z",
+      "gpt": "Im Zug zum Strand fragt ich die Sitznachbarin: „Welches Ziel haben wir?“ Sie lächelt: „Wir fahren gerade nach Hause.“",
+      "qwen": "Auf der Bergwiese gähnt der Hund. Er hat die Wanderschuhe verwechselt.",
+      "archive": "Im Urlaub steht im Plan „Freier Nachmittag“. Meine Freundin hat ihn ausgedruckt und in drei Zeitfenster eingeteilt."
     }
   ]
 }
