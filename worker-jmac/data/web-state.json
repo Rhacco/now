@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T16:41:06.898Z",
-      "gpt": "Ich mache Yoga, um Stress abzubauen – dann stolpere ich über meine Yogamatte und finde endlich Ruhe, weil ich nicht mehr laufen muss.",
-      "qwen": "Ich bin gerade beim Yoga so tief in die Meditation versunken, dass ich mein Handy mit dem Kopf zerschlagen habe.",
-      "archive": "Im Yogakurs soll ich mir einen Ort vorstellen, an dem ich vollkommen ruhig bin. Ich denke an mein Sofa, und jetzt will ich nach Hause."
-    },
-    {
       "timestamp": "2026-11-22T16:44:36.061Z",
       "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich: „Im Kurs „Wie man den Chef überlistet“.“",
       "qwen": "Der Chef ruft mich nach dem Vorstellungsgespräch. „Fangen Sie morgen an“, sagt er, „Sie brauchen den Kurs erst ab nächster Woche.“",
@@ -300,6 +294,12 @@
       "gpt": "Im Zug zum Strand fragt ich die Sitznachbarin: „Welches Ziel haben wir?“ Sie lächelt: „Wir fahren gerade nach Hause.“",
       "qwen": "Auf der Bergwiese gähnt der Hund. Er hat die Wanderschuhe verwechselt.",
       "archive": "Im Urlaub steht im Plan „Freier Nachmittag“. Meine Freundin hat ihn ausgedruckt und in drei Zeitfenster eingeteilt."
+    },
+    {
+      "timestamp": "2026-12-11T00:54:27.596Z",
+      "gpt": "Mama ruft: „Wer hat den letzten Keks genommen?“ Papa grinst, zieht die leere Packung hervor – er war der Keks‑versteckte Staubsauger.",
+      "qwen": "Mama sagt: „Das Baby ist endlich still!“ Ich frage froh: „Endlich?“ Sie seufzt: „Nee, ich hab’s eingewickelt.“",
+      "archive": "Beim Frühstück frage ich, wer die letzte Marmelade aufgebraucht hat. Alle wissen erstaunlich viel darüber, wer es nicht war."
     }
   ]
 }
