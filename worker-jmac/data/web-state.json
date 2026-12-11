@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T16:44:36.061Z",
-      "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich: „Im Kurs „Wie man den Chef überlistet“.“",
-      "qwen": "Der Chef ruft mich nach dem Vorstellungsgespräch. „Fangen Sie morgen an“, sagt er, „Sie brauchen den Kurs erst ab nächster Woche.“",
-      "archive": "Beim Bewerbungstraining sollen wir uns in drei Worten beschreiben. Ich sage: „Pünktlich, vorbereitet, hungrig“, und plötzlich gibt es eine Pause."
-    },
-    {
       "timestamp": "2026-11-22T16:45:35.978Z",
       "gpt": "Im Zug zum Strand fragt die Dame neben mir: „Haben Sie noch ein Fenster frei?“ Ich zeige ihr mein Handy – ich habe das „Meer“ im Hintergrund.",
       "qwen": "Sagte der Pfadfinder: „Ich bin seit drei Tagen im Wald verschwunden.“ – „Warum soll ich dir glauben?“",
@@ -300,6 +294,12 @@
       "gpt": "Mama ruft: „Wer hat den letzten Keks genommen?“ Papa grinst, zieht die leere Packung hervor – er war der Keks‑versteckte Staubsauger.",
       "qwen": "Mama sagt: „Das Baby ist endlich still!“ Ich frage froh: „Endlich?“ Sie seufzt: „Nee, ich hab’s eingewickelt.“",
       "archive": "Beim Frühstück frage ich, wer die letzte Marmelade aufgebraucht hat. Alle wissen erstaunlich viel darüber, wer es nicht war."
+    },
+    {
+      "timestamp": "2026-12-11T16:03:34.029Z",
+      "gpt": "Im Fundbüro fragt die Angestellte: „Haben Sie das Formular ausgefüllt?“ Der Mann antwortet: „Nein, ich habe nur den verlorenen Kugelschreiber gefunden.“",
+      "qwen": "Ich gab am Fundbüro den Namen des Funds an. Die Dame fragte: „Und wie heißt der Hund?“",
+      "archive": "Im Fundbüro frage ich nach meinem Schlüsselbund. Als besonderes Merkmal nenne ich den Anhänger mit der Aufschrift „Nicht verlieren“."
     }
   ]
 }
