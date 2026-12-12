@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T16:45:35.978Z",
-      "gpt": "Im Zug zum Strand fragt die Dame neben mir: „Haben Sie noch ein Fenster frei?“ Ich zeige ihr mein Handy – ich habe das „Meer“ im Hintergrund.",
-      "qwen": "Sagte der Pfadfinder: „Ich bin seit drei Tagen im Wald verschwunden.“ – „Warum soll ich dir glauben?“",
-      "archive": "Beim Picknick sollte jeder eine Kleinigkeit mitbringen. Einer kommt mit einem Grill, und auf einmal wirkt mein Glas Gurken sehr bescheiden."
-    },
-    {
       "timestamp": "2026-11-22T16:46:42.163Z",
       "gpt": "Im Museum fragt ein Besucher nach dem Filmprogramm, die Bibliothekarin überreicht ihm leise ein Buch: „Hier steht, was im Kino läuft.“",
       "qwen": "Im Museum fragte ich nach dem Ausgang. Die Wächterin deutete auf die Tür und sagte: „Der kostet extra.“",
@@ -300,6 +294,12 @@
       "gpt": "Im Fundbüro fragt die Angestellte: „Haben Sie das Formular ausgefüllt?“ Der Mann antwortet: „Nein, ich habe nur den verlorenen Kugelschreiber gefunden.“",
       "qwen": "Ich gab am Fundbüro den Namen des Funds an. Die Dame fragte: „Und wie heißt der Hund?“",
       "archive": "Im Fundbüro frage ich nach meinem Schlüsselbund. Als besonderes Merkmal nenne ich den Anhänger mit der Aufschrift „Nicht verlieren“."
+    },
+    {
+      "timestamp": "2026-12-12T08:10:43.713Z",
+      "gpt": "Ich rief den Kundendienst, weil mein Paket nie ankam – sie sagten, es sei schon im Urlaub, weil es zu lange bei mir auf der Couch lag.",
+      "qwen": "Der Paketbote fragt: „Können Sie kurz unterschreiben?“ Ich sage: „Nein, ich bin gerade im Bad.“",
+      "archive": "Der Kundendienst sagt: „Es tut uns leid, dass Sie unzufrieden sind.“ Ich sage: „Mir wäre lieber, Sie wären überrascht.“"
     }
   ]
 }
