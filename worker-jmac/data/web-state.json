@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T16:47:39.966Z",
-      "gpt": "Im Yoga‑Kurs fragt die Lehrerin: „Wer kann die Katze strecken?“ Da steht ein Bodybuilder und sagt: „Nur, wenn ich vorher noch ein Aufwärmen mache.“",
-      "qwen": "Ich wollte beim Yoga entspannen, aber die Pose hat mein Knie so sehr gebeugt, dass ich jetzt noch immer kreische.",
-      "archive": "Im Tanzkurs sagt die Lehrerin: „Nur einer führt.“ Mein Partner schaut mich an, und wir melden uns beide freiwillig."
-    },
-    {
       "timestamp": "2026-11-22T16:50:26.369Z",
       "gpt": "Im Supermarkt fragt die Kassiererin: „Möchten Sie eine Tüte?“ Auf dem Wochenmarkt antwortet der Kunde: „Nur, wenn Sie mir das Gemüse einpacken.“",
       "qwen": "Beim Wochenmarkt frage ich nach dem Fäustling, die Bäuerin lächelt: „Den gibt's nur im Supermarkt, hier verkaufen wir echte Kartoffeln.“",
@@ -300,6 +294,12 @@
       "gpt": "Im Supermarkt fragt die Kundin nach glutenfreiem Brot, die Verkäuferin reicht ihr ein leeres Regal und sagt: „Hier haben wir das reinste „Nichts‑gluten“.",
       "qwen": "Im Baumarkt fragt die Frau: „Haben Sie diese Farbe ungemischt?“\nDer Verkäufer mustert sie: „Sehr geehrte Kundin, ich bin der Leiter der Abteilung.“",
       "archive": "Beim Schneider heißt es, die Hose sitze perfekt. Ich frage, ob das auch gilt, wenn ich mich bewege."
+    },
+    {
+      "timestamp": "2026-12-13T13:25:44.891Z",
+      "gpt": "Im Supermarkt fragt ich die Verkäuferin nach einer glutenfreien Alternative für Brot – sie reicht mir ein Buch über Ernährung.",
+      "qwen": "Der Verkäufer fragte: „Brauchen Sie dazu noch eine Beratung?“ Ich sagte: „Nein, ich will nur Geld verlieren.“",
+      "archive": "Beim Schuhkauf macht die Verkäuferin einen Schritt zurück und betrachtet mich. „Sie gehen noch ein bisschen unsicher“, sagt sie; ich trage zum ersten Mal Schuhe mit diesem Preis."
     }
   ]
 }
