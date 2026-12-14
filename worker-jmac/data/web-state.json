@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T16:50:26.369Z",
-      "gpt": "Im Supermarkt fragt die Kassiererin: „Möchten Sie eine Tüte?“ Auf dem Wochenmarkt antwortet der Kunde: „Nur, wenn Sie mir das Gemüse einpacken.“",
-      "qwen": "Beim Wochenmarkt frage ich nach dem Fäustling, die Bäuerin lächelt: „Den gibt's nur im Supermarkt, hier verkaufen wir echte Kartoffeln.“",
-      "archive": "Beim Bäcker frage ich, welches Brot besonders lange frisch bleibt. Die Verkäuferin schaut auf meine Einkaufstasche und empfiehlt mir kleinere Portionen."
-    },
-    {
       "timestamp": "2026-11-22T22:11:08.335Z",
       "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich antworte: „Im Kurs ‚Wie überlebe ich endlose Bewerbungsrunden‘.“",
       "qwen": "Ich fragte nach Weiterbildung, aber der Chef meinte: „Dafür gibt’s kein Budget.“",
@@ -300,6 +294,12 @@
       "gpt": "Im Supermarkt fragt ich die Verkäuferin nach einer glutenfreien Alternative für Brot – sie reicht mir ein Buch über Ernährung.",
       "qwen": "Der Verkäufer fragte: „Brauchen Sie dazu noch eine Beratung?“ Ich sagte: „Nein, ich will nur Geld verlieren.“",
       "archive": "Beim Schuhkauf macht die Verkäuferin einen Schritt zurück und betrachtet mich. „Sie gehen noch ein bisschen unsicher“, sagt sie; ich trage zum ersten Mal Schuhe mit diesem Preis."
+    },
+    {
+      "timestamp": "2026-12-14T04:31:13.272Z",
+      "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich antworte: „Im nächsten Weiterbildungsseminar, das Sie gerade absagen.“",
+      "qwen": "Der Personalchef fragt nach meinen Weiterbildungen. Ich sage: „Ich lerne gerade, nein zu sagen.“",
+      "archive": "Im Vorstellungsgespräch fragt man, ob ich gut mit Kritik umgehen kann. „Grundsätzlich ja“, sage ich, „solange wir vorher über die Formulierung sprechen.“"
     }
   ]
 }
