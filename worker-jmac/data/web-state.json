@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-22T22:11:08.335Z",
-      "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich antworte: „Im Kurs ‚Wie überlebe ich endlose Bewerbungsrunden‘.“",
-      "qwen": "Ich fragte nach Weiterbildung, aber der Chef meinte: „Dafür gibt’s kein Budget.“",
-      "archive": "Im Onlinekurs soll jeder sagen, was er sich erhofft. Ich sage: „Dass wir vor dem Ende noch zum Inhalt kommen.“"
-    },
-    {
       "timestamp": "2026-11-23T02:46:35.221Z",
       "gpt": "Im Wartezimmer fragt die Ärztin: „Wie fühlen Sie sich?“ – Ich antworte: „Wie ein Rezept, das noch nie eingelöst wurde.“",
       "qwen": "Mir fällt die Zunge aus dem Mund.\nDer Apotheker sagt: „Dann zögern Sie doch bitte nicht!\"",
@@ -300,6 +294,12 @@
       "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich antworte: „Im nächsten Weiterbildungsseminar, das Sie gerade absagen.“",
       "qwen": "Der Personalchef fragt nach meinen Weiterbildungen. Ich sage: „Ich lerne gerade, nein zu sagen.“",
       "archive": "Im Vorstellungsgespräch fragt man, ob ich gut mit Kritik umgehen kann. „Grundsätzlich ja“, sage ich, „solange wir vorher über die Formulierung sprechen.“"
+    },
+    {
+      "timestamp": "2026-12-14T21:28:51.468Z",
+      "gpt": "Im Fundbüro fragt die Beamtin: „Haben Sie das Formular 7‑B für verlorene Schlüssel ausgefüllt?“ Ich antworte: „Nein, ich habe den Schlüssel schon gefunden.“",
+      "qwen": "„Ich habe das Formular für den Fund eines Schlüssels ausgefüllt.“\nDie Behörde erwiderte: „Wir müssen nun die Identität des Schlüssels prüfen.“",
+      "archive": "Auf dem Formular soll ich „Sonstiges“ ankreuzen und erklären. Ich schreibe: „Das müsste eigentlich Ihre Kategorie sein.“"
     }
   ]
 }
