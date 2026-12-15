@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-23T02:46:35.221Z",
-      "gpt": "Im Wartezimmer fragt die Ärztin: „Wie fühlen Sie sich?“ – Ich antworte: „Wie ein Rezept, das noch nie eingelöst wurde.“",
-      "qwen": "Mir fällt die Zunge aus dem Mund.\nDer Apotheker sagt: „Dann zögern Sie doch bitte nicht!\"",
-      "archive": "Die Sprechstundenhilfe fragt, ob ich einen Termin habe. Ich sage ja, und sie antwortet: „Schön, dann sind wir uns schon mal einig.“"
-    },
-    {
       "timestamp": "2026-11-23T11:21:26.692Z",
       "gpt": "Ich rief den Kundendienst, weil das Paket nie ankam – sie sagten, es sei schon im Urlaub, weil es „zu schwer für den Versand“ war.",
       "qwen": "Der Paketbote klingelt, ich rufe „Hier!“. Er spricht: „Nein, ich bin von der Post.“",
@@ -300,6 +294,12 @@
       "gpt": "Im Fundbüro fragt die Beamtin: „Haben Sie das Formular 7‑B für verlorene Schlüssel ausgefüllt?“ Ich antworte: „Nein, ich habe den Schlüssel schon gefunden.“",
       "qwen": "„Ich habe das Formular für den Fund eines Schlüssels ausgefüllt.“\nDie Behörde erwiderte: „Wir müssen nun die Identität des Schlüssels prüfen.“",
       "archive": "Auf dem Formular soll ich „Sonstiges“ ankreuzen und erklären. Ich schreibe: „Das müsste eigentlich Ihre Kategorie sein.“"
+    },
+    {
+      "timestamp": "2026-12-15T15:37:58.893Z",
+      "gpt": "Ich mache Yoga im Park, strecke mich tief und plötzlich ruft ein Hund: „Endlich, du hast den perfekten Platz zum Buddeln gefunden!“",
+      "qwen": "Ich mache Yoga, um Stress abzubauen. Der Trainer sagt: „Dein Körper zittert nicht vor Anspannung, sondern vor Kälte.“",
+      "archive": "Beim Wandern sagt die Gruppenleiterin: „Wir gehen gemütlich.“ Drei Minuten später sind alle damit beschäftigt, sie wiederzufinden."
     }
   ]
 }
