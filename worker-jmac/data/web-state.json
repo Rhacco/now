@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-23T11:21:26.692Z",
-      "gpt": "Ich rief den Kundendienst, weil das Paket nie ankam – sie sagten, es sei schon im Urlaub, weil es „zu schwer für den Versand“ war.",
-      "qwen": "Der Paketbote klingelt, ich rufe „Hier!“. Er spricht: „Nein, ich bin von der Post.“",
-      "archive": "Das Ersatzteil kommt laut Kundendienst morgen. Seit vier E-Mails ist es immer noch derselbe morgige Tag."
-    },
-    {
       "timestamp": "2026-11-23T22:47:00.085Z",
       "gpt": "Mama ruft: „Kinder, ich habe das neue Rezept ausprobiert – das Essen ist jetzt komplett glutenfrei.“ Die Kinder starren: „Dann essen wir doch einfach Brot.“",
       "qwen": "Ich fragte meine Frau, ob sie mich liebt. Sie sagte: „Ja, aber nur leise, wenn du sprichst.“",
@@ -300,6 +294,12 @@
       "gpt": "Ich mache Yoga im Park, strecke mich tief und plötzlich ruft ein Hund: „Endlich, du hast den perfekten Platz zum Buddeln gefunden!“",
       "qwen": "Ich mache Yoga, um Stress abzubauen. Der Trainer sagt: „Dein Körper zittert nicht vor Anspannung, sondern vor Kälte.“",
       "archive": "Beim Wandern sagt die Gruppenleiterin: „Wir gehen gemütlich.“ Drei Minuten später sind alle damit beschäftigt, sie wiederzufinden."
+    },
+    {
+      "timestamp": "2026-12-16T07:28:22.821Z",
+      "gpt": "Mama ruft: „Wer hat die letzte Banane gegessen?“ – Der Hund bellt: „Ich dachte, das ist Familien‑Sharing.“",
+      "qwen": "Ich fragte meinen Vater nach Rat. „Weise“ sagte er, „ist, wer aus den Fehlern anderer lernt.“",
+      "archive": "Mein Vater ruft an, weil er eine Sprachnachricht verschicken will. Danach bedankt er sich mit einer zwölfminütigen Sprachnachricht."
     }
   ]
 }
