@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-23T22:47:00.085Z",
-      "gpt": "Mama ruft: „Kinder, ich habe das neue Rezept ausprobiert – das Essen ist jetzt komplett glutenfrei.“ Die Kinder starren: „Dann essen wir doch einfach Brot.“",
-      "qwen": "Ich fragte meine Frau, ob sie mich liebt. Sie sagte: „Ja, aber nur leise, wenn du sprichst.“",
-      "archive": "Meine Tante sagt, das Geschenk sei nur eine Kleinigkeit. Dann bittet sie mich, zwei Leute zum Tragen zu holen."
-    },
-    {
       "timestamp": "2026-11-24T06:30:31.743Z",
       "gpt": "Beim Abendessen fragt die Tochter: „Papa, warum hast du die Tomaten weggeschnitten?“ – „Damit du endlich lernst, Gemüse zu schälen.“",
       "qwen": "Ich habe meiner Frau versprochen, den Geschirrspüler nie wieder zu vollzuladen. Sie hat die Tassen nur in den Herd geschoben.",
@@ -300,6 +294,12 @@
       "gpt": "Mama ruft: „Wer hat die letzte Banane gegessen?“ – Der Hund bellt: „Ich dachte, das ist Familien‑Sharing.“",
       "qwen": "Ich fragte meinen Vater nach Rat. „Weise“ sagte er, „ist, wer aus den Fehlern anderer lernt.“",
       "archive": "Mein Vater ruft an, weil er eine Sprachnachricht verschicken will. Danach bedankt er sich mit einer zwölfminütigen Sprachnachricht."
+    },
+    {
+      "timestamp": "2026-12-16T18:16:38.735Z",
+      "gpt": "Im Zug zum Strand fragt der Tourist: „Gibt's hier WLAN?“ Der Schaffner lächelt: „Nur, wenn Sie den Ozean anrufen.“",
+      "qwen": "Im Urlaub: „Kann ich das Zimmer wechseln?“\n„Leider nicht, Herr Müller. Sie schlafern hier seit März auf dem Standplatz.",
+      "archive": "Am Strand reserviert jemand eine Liege mit seinem Handtuch. Abends hatte das Handtuch deutlich mehr Urlaub als sein Besitzer."
     }
   ]
 }
