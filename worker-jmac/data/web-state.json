@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-24T06:30:31.743Z",
-      "gpt": "Beim Abendessen fragt die Tochter: „Papa, warum hast du die Tomaten weggeschnitten?“ – „Damit du endlich lernst, Gemüse zu schälen.“",
-      "qwen": "Ich habe meiner Frau versprochen, den Geschirrspüler nie wieder zu vollzuladen. Sie hat die Tassen nur in den Herd geschoben.",
-      "archive": "Meine Mutter sagt, ich könne immer ehrlich sein. Als ich ihr Essen vorsichtig nachsalze, frage ich mich, ob das auch für stille Gesten gilt."
-    },
-    {
       "timestamp": "2026-11-24T18:12:17.698Z",
       "gpt": "Im Bus fragt der Fahrer: „Wer hat das Ticket vergessen?“ – Der Fahrer selbst, weil er gerade im Fahrplan blättert.",
       "qwen": "Ich dränge mich im vollen Bus gerade an den Fahrer vorbei. Er schimpft: „Hau ab, du bist im Taxi!“",
@@ -300,6 +294,12 @@
       "gpt": "Im Zug zum Strand fragt der Tourist: „Gibt's hier WLAN?“ Der Schaffner lächelt: „Nur, wenn Sie den Ozean anrufen.“",
       "qwen": "Im Urlaub: „Kann ich das Zimmer wechseln?“\n„Leider nicht, Herr Müller. Sie schlafern hier seit März auf dem Standplatz.",
       "archive": "Am Strand reserviert jemand eine Liege mit seinem Handtuch. Abends hatte das Handtuch deutlich mehr Urlaub als sein Besitzer."
+    },
+    {
+      "timestamp": "2026-12-17T00:20:07.444Z",
+      "gpt": "Ich rufe den Kundendienst, weil das Paket leer ankam – der Zusteller meinte, er habe „nur Luftpost“ geschickt.",
+      "qwen": "Der Kurier riss den Karton auf und rief: „Hier fehlt doch die Ware!“\nIch zeigte auf die leere Schachtel: „Doch, die ist drin.“",
+      "archive": "Der Monteur wollte ein Foto vom beschädigten Tisch. Auf dem Bild liegt die Aufbauanleitung daneben, damit man sieht, wer angefangen hat."
     }
   ]
 }
