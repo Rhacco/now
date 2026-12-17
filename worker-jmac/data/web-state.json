@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-25T02:31:53.435Z",
-      "gpt": "Im Zug zur Bergewanderung fragt mein Freund, ob wir ein Lagerfeuer machen dürfen – ich zeige ihm den Notausgang.",
-      "qwen": "Ich frage nach dem Weg zur Strandpromenade. Der Einheimische zeigt in die andere Richtung und sagt: „Die gibt’s nicht, hier ist nur die Müllabfuhr.“",
-      "archive": "Im Hotel frage ich nach dem späten Check-out. „Zwölf Uhr“, sagt der Rezeptionist; mein Urlaubswecker findet das Wort „spät“ ziemlich gewagt."
-    },
-    {
       "timestamp": "2026-11-25T11:40:00.360Z",
       "gpt": "Im Zug zur Bergewanderung fragt die Frau: „Gibt's hier WLAN?“ Der Schaffner lächelt: „Nur wenn du den Gipfel erreichst.“",
       "qwen": "Ich wollte meinen Urlaub am Strand genießen, doch die Wellen haben mich ins Deep gekippt. Nun bin ich so weit draußen, dass ich eigentlich schon in der Arbeit bin.",
@@ -300,6 +294,12 @@
       "gpt": "Ich stand in der Bibliothek, hörte Popcorn knistern. Im Kino war das Museum aus.",
       "qwen": "Im Museum fragte ich nach dem Ausgang, doch der Wächter wandte sich ab. „Hier ist alles nur zum Ansehen“, flüsterte er.",
       "archive": "Im Museum deute ich eine leere Vitrine als Kritik am Konsum. Der Aufseher sagt: „Wir bauen gerade um.“"
+    },
+    {
+      "timestamp": "2026-12-17T13:17:17.566Z",
+      "gpt": "Ich füllte das Fundbüro-Formular aus, doch das gefundene Portemonnaie war leer – das war die fehlende Unterschrift.",
+      "qwen": "Ich füllte das Fundbüro-Formular aus. Die Beamte fragte: „Und was haben Sie verloren?“",
+      "archive": "Im Fundbüro wurde mein verlorener Kalender gefunden. Den Abholtermin sollte ich mir notieren, aber genau dafür brauche ich ihn."
     }
   ]
 }
