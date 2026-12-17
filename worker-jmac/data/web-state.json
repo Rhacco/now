@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-24T18:12:17.698Z",
-      "gpt": "Im Bus fragt der Fahrer: „Wer hat das Ticket vergessen?“ – Der Fahrer selbst, weil er gerade im Fahrplan blättert.",
-      "qwen": "Ich dränge mich im vollen Bus gerade an den Fahrer vorbei. Er schimpft: „Hau ab, du bist im Taxi!“",
-      "archive": "Das Navi sagt: „Sie haben Ihr Ziel erreicht.“ Ich stehe vor einer Baustelle und bewundere seine niedrigen Erwartungen."
-    },
-    {
       "timestamp": "2026-11-25T02:31:53.435Z",
       "gpt": "Im Zug zur Bergewanderung fragt mein Freund, ob wir ein Lagerfeuer machen dürfen – ich zeige ihm den Notausgang.",
       "qwen": "Ich frage nach dem Weg zur Strandpromenade. Der Einheimische zeigt in die andere Richtung und sagt: „Die gibt’s nicht, hier ist nur die Müllabfuhr.“",
@@ -300,6 +294,12 @@
       "gpt": "Ich rufe den Kundendienst, weil das Paket leer ankam – der Zusteller meinte, er habe „nur Luftpost“ geschickt.",
       "qwen": "Der Kurier riss den Karton auf und rief: „Hier fehlt doch die Ware!“\nIch zeigte auf die leere Schachtel: „Doch, die ist drin.“",
       "archive": "Der Monteur wollte ein Foto vom beschädigten Tisch. Auf dem Bild liegt die Aufbauanleitung daneben, damit man sieht, wer angefangen hat."
+    },
+    {
+      "timestamp": "2026-12-17T06:13:22.777Z",
+      "gpt": "Ich stand in der Bibliothek, hörte Popcorn knistern. Im Kino war das Museum aus.",
+      "qwen": "Im Museum fragte ich nach dem Ausgang, doch der Wächter wandte sich ab. „Hier ist alles nur zum Ansehen“, flüsterte er.",
+      "archive": "Im Museum deute ich eine leere Vitrine als Kritik am Konsum. Der Aufseher sagt: „Wir bauen gerade um.“"
     }
   ]
 }
