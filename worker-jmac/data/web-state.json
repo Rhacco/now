@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-25T11:40:00.360Z",
-      "gpt": "Im Zug zur Bergewanderung fragt die Frau: „Gibt's hier WLAN?“ Der Schaffner lächelt: „Nur wenn du den Gipfel erreichst.“",
-      "qwen": "Ich wollte meinen Urlaub am Strand genießen, doch die Wellen haben mich ins Deep gekippt. Nun bin ich so weit draußen, dass ich eigentlich schon in der Arbeit bin.",
-      "archive": "Am Strand sagt mein Freund: „Hier ist es wunderbar ruhig.“ Dann schaltet er seine Bluetooth-Box an, damit es gemütlich wird."
-    },
-    {
       "timestamp": "2026-11-25T20:40:08.059Z",
       "gpt": "Der Paketbote klingelt, ich öffne die Tür, und er fragt: „Haben Sie das Rücksendeetikett für meine Gehaltserhöhung?“",
       "qwen": "Der Bot fragt: „Kann ich das Paket an die Wohnungstür stellen?“\nIch: „Nein, an die Katze. Sie ist die einzige, die zu Hause ist.“",
@@ -300,6 +294,12 @@
       "gpt": "Ich füllte das Fundbüro-Formular aus, doch das gefundene Portemonnaie war leer – das war die fehlende Unterschrift.",
       "qwen": "Ich füllte das Fundbüro-Formular aus. Die Beamte fragte: „Und was haben Sie verloren?“",
       "archive": "Im Fundbüro wurde mein verlorener Kalender gefunden. Den Abholtermin sollte ich mir notieren, aber genau dafür brauche ich ihn."
+    },
+    {
+      "timestamp": "2026-12-17T18:30:24.605Z",
+      "gpt": "Im Supermarkt fragt die Kassiererin: „Möchten Sie eine Tüte?“ Am Wochenmarkt legt der Kunde die Gurke zurück – er kauft nur im Angebot.",
+      "qwen": "Auf dem Wochenmarkt kostet die Tomate zwei Euro, im Supermarkt nur einen.",
+      "archive": "Am Obststand frage ich, ob die Erdbeeren süß sind. Die Verkäuferin probiert eine und sagt: „Die hier nicht.“"
     }
   ]
 }
