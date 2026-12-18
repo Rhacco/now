@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-26T12:27:06.269Z",
-      "gpt": "Im Wartezimmer fragt die Krankenschwester: „Wie fühlen Sie sich?“ – „Wie ein Rezept, das nie eingelöst wird.“",
-      "qwen": "Der Arzt sagt: „Zwei Tabletten täglich.“ In der Apotheke fragt er: „Ist das auch mit dem Alkohol?“",
-      "archive": "Beim Zahnarzt soll ich melden, wenn mir etwas unangenehm ist. Als er mir die neue Terminserie zeigt, hebe ich vorsichtig die Hand."
-    },
-    {
       "timestamp": "2026-11-26T21:50:08.290Z",
       "gpt": "Im Zug fragt die Durchsage: „Bitte anschnallen.“ Ich schaue verwirrt, weil ich gerade erst eingestiegen bin – und das Taxi wartet draußen.",
       "qwen": "Ich rufe ein Taxi, der Fahrer fährt los.\nIch sage: „Ah, die Bahn ist doch schneller.“",
@@ -300,6 +294,12 @@
       "gpt": "Im Wartezimmer fragt die Ärztin: „Wie fühlen Sie sich?“ Der Patient antwortet: „Wie die Tabletten, die ich gleich in der Apotheke abhole – noch nicht wirksam.“",
       "qwen": "Im Wartezimmer flüstert die Frau: „Mein Arzt hat mir drei Tage Ruhe prescribed.“ Sie schaut genervt auf die Uhr: „Und ich bin seit zwei Stunden hier.“",
       "archive": "An der Anmeldung fragt man, ob ich meinen Fragebogen vollständig ausgefüllt habe. Ich sage: „Ja, bis auf die Frage, warum ich so nervös bin.“"
+    },
+    {
+      "timestamp": "2026-12-18T07:12:53.099Z",
+      "gpt": "Im Café bestellt er einen „flüssigen Kuchen“ und bekommt einen Cappuccino, der plötzlich nach Schokoladenkuchen duftet – er hat das Dessert aus Versehen getrunken.",
+      "qwen": "Ich fragte im Café: „Gibt’s das auch ohne Kaffee?“ Der Barista starrte mich an: „Dann sind’s nur Kekse.",
+      "archive": "Im Café frage ich nach Kuchen ohne Sahne. Die Bedienung bringt ihn mit Sahne daneben, damit ich selbst entscheiden kann."
     }
   ]
 }
