@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-26T03:08:34.797Z",
-      "gpt": "Der Nachbar klopft, weil sein Rasenmäher wieder laut ist – ich sag: „Kein Problem, ich habe ihn gerade zum Yoga angemeldet.“",
-      "qwen": "Die Mieterhöhung traf mich härter als der Lärm der neuen Nachbarn.",
-      "archive": "Unser Haus hat jetzt eine Ruhezeit ab 22 Uhr. Die Versammlung, auf der wir das beschlossen haben, endete um halb eins."
-    },
-    {
       "timestamp": "2026-11-26T12:27:06.269Z",
       "gpt": "Im Wartezimmer fragt die Krankenschwester: „Wie fühlen Sie sich?“ – „Wie ein Rezept, das nie eingelöst wird.“",
       "qwen": "Der Arzt sagt: „Zwei Tabletten täglich.“ In der Apotheke fragt er: „Ist das auch mit dem Alkohol?“",
@@ -300,6 +294,12 @@
       "gpt": "Im Zug verpasst er den Anschluss, im Bus sitzt er neben dem Fahrer, im Taxi wird er überholt – im Auto findet er endlich einen Parkplatz.",
       "qwen": "Ich sage dem Taxifahrer, ich will zur U-Bahn-Station. Er fährt drei Kilometer weiter und stoppt vor einem Bahnhof.",
       "archive": "An der Haltestelle sagt die Anzeige „Bus in zwei Minuten“. Nach zehn Minuten denke ich, das ist wohl die Zeit, die der Bus selbst noch hat."
+    },
+    {
+      "timestamp": "2026-12-18T01:38:30.870Z",
+      "gpt": "Im Wartezimmer fragt die Ärztin: „Wie fühlen Sie sich?“ Der Patient antwortet: „Wie die Tabletten, die ich gleich in der Apotheke abhole – noch nicht wirksam.“",
+      "qwen": "Im Wartezimmer flüstert die Frau: „Mein Arzt hat mir drei Tage Ruhe prescribed.“ Sie schaut genervt auf die Uhr: „Und ich bin seit zwei Stunden hier.“",
+      "archive": "An der Anmeldung fragt man, ob ich meinen Fragebogen vollständig ausgefüllt habe. Ich sage: „Ja, bis auf die Frage, warum ich so nervös bin.“"
     }
   ]
 }
