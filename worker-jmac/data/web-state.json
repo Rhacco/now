@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-27T03:49:51.245Z",
-      "gpt": "Im Yoga‑Kurs fragt die Lehrerin: „Wer kann mir die Entspannung zeigen?“ – Der Anfänger legt die Matte weg und bestellt sich ein Bier.",
-      "qwen": "Der Personal Trainer schrie: „Noch eine Wiederholung!“\nDer Kunde zählte: „Zehn, elf, zwölf.“",
-      "archive": "Im Atemkurs heißt es, wir sollen ganz entspannt bleiben. Dann holt die Lehrerin eine Stoppuhr heraus."
-    },
-    {
       "timestamp": "2026-11-27T13:13:13.903Z",
       "gpt": "Mama fragt: „Warum liegt dein Teller immer im Kühlschrank?“  \nTim: „Weil ich das Essen nicht mehr finden kann.“",
       "qwen": "Mama fragt: „Wer hat das letzte Brot aufgegessen?“\nAlle ansehen mich, bis ich draufkomme: Ich habe es nur gegessen, nicht aufgegessen.",
@@ -300,6 +294,12 @@
       "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ Ich antworte: „Im Lebenslauf, den Sie gerade lesen.“",
       "qwen": "Ich erzählte im Vorstellungsgespräch stolz von meinem neu absolvierten Phd. Der Chef nickte nur und fragte, ob ich auch den Führerschein schon hätte.",
       "archive": "Im Vorstellungsgespräch fragt man, warum ich den Arbeitsplatz wechseln möchte. Ich sage: „Wegen der Entwicklungsmöglichkeiten“, und hoffe, es fragt niemand, wessen."
+    },
+    {
+      "timestamp": "2026-12-18T18:42:26.938Z",
+      "gpt": "Ich warte im Wartezimmer, die Ärztin ruft mich: „Bitte nehmen Sie gleich die Tabletten im Flur.“ – Der Apotheker lächelte: „Ich bin heute im Dienst.“",
+      "qwen": "Ich frage den Arzt, ob ich mein Medikament in der Apotheke abholen kann. Er nickt und sagt: „Ja, aber die hat heute geschlossen.“",
+      "archive": "Im Wartezimmer frage ich nach dem WLAN. Die Mitarbeiterin sagt, wir sollen es uns hier nicht zu gemütlich machen."
     }
   ]
 }
