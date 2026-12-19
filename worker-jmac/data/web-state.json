@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-29T01:33:36.128Z",
-      "gpt": "Ich mache Yoga, um mich zu entspannen, doch beim herabschauenden Hund entdeckt meine Katze die Decke und rollt sich wie ein Ball darauf.",
-      "qwen": "Ich dachte, beim Yoga schmilzt der Stress. Stattdessen habe ich nur den Schweiß meiner Mitbewohner abgewischt.",
-      "archive": "Im Fitnessstudio steht „Geräte bitte abwischen“. Der Mann neben mir wischt sein Handy ab und geht."
-    },
-    {
       "timestamp": "2026-11-29T09:22:37.738Z",
       "gpt": "Im Café fragt die Kellnerin: „Möchten Sie lieber einen Cappuccino oder einen Espresso?“ Der Kunde meint: „Einen Kaffee, bitte – ich bin gerade im Restaurant.“",
       "qwen": "Ich bestellte im Restaurant: „Das Schnitzel ohne Panade.“\nDie Köchin schaute mich an: „Dann ist es ein Fleischstück.“",
@@ -300,6 +294,12 @@
       "gpt": "Im Wartezimmer fragt die Ärztin: „Wie lange haben Sie schon Schmerzen?“ Der Patient schaut auf die Rezeptur im Apothekenregal und meint: „Seit gestern.“",
       "qwen": "Der Arzt sagt: „Sie müssen täglich eine Tablette nehmen.“\nIch frage: „Und was passiert, wenn ich die vergesse?“\nEr antwortet: „Dann schwimmt Ihr Auto auf der Donau.\"",
       "archive": "Die Sprechstundenhilfe fragt, ob ich einen Termin habe. Ich sage ja, und sie antwortet: „Schön, dann sind wir uns schon mal einig.“"
+    },
+    {
+      "timestamp": "2026-12-19T20:28:14.861Z",
+      "gpt": "Beim Yoga-Workshop fragt die Lehrerin: „Wer kann die Katze strecken?“ – Der Hund bellt und macht den herabschauenden Hund.",
+      "qwen": "Ich will ab morgen nur noch Yoga machen. Dafür habe ich heute schon den ganzen Tag auf dem Sofa liegend den Fernseher angestarrt.",
+      "archive": "Im Tanzkurs sagt die Lehrerin: „Nur einer führt.“ Mein Partner schaut mich an, und wir melden uns beide freiwillig."
     }
   ]
 }
