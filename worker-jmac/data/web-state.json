@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-27T22:01:43.146Z",
-      "gpt": "Ich habe meiner Nachbarin einen Kuchen gebracht, weil sie laut schrie, dass ihr Kühlschrank leer ist – sie meinte, das sei ein „Keks‑Notfall“.",
-      "qwen": "Nachbar meckert über meine laute Party. Ich frage: „Soll ich leiser werden?“ Er nickt eilig und haut die Tür zu.",
-      "archive": "Im Hausflur hängt ein Zettel: „Wer hat meinen Besen?“ Darunter steht: „Kann ich dir sagen, sobald ich fertig bin.“"
-    },
-    {
       "timestamp": "2026-11-28T03:50:31.778Z",
       "gpt": "Ich klopfe beim Nachbarn an, weil die Heizung im Flur zu laut ist – er öffnet die Tür, schaltet den Thermostat aus und sagt: „Stille!“",
       "qwen": "Ich frage den Nachbarn, ob er die Party hört. Er schaltet den Fernseher auf lauter.",
@@ -300,6 +294,12 @@
       "gpt": "Im Meeting fragt der Chef: „Wie steht’s mit den Deadlines?“ Die Kollegin antwortet: „Keine Sorge, ich habe die Termine schon ins Wochenende verschoben.“",
       "qwen": "Der Chef fragt: „Haben Sie die Sitzung abgelehnt?“\nIch sage: „Nein, ich habe nur auf ‚Abwesenheit‘ geschaltet.“",
       "archive": "In der Besprechung fragt jemand, ob es noch Fragen gibt. Alle schweigen, bis der Chef sagt: „Dann verteile ich jetzt die Aufgaben.“"
+    },
+    {
+      "timestamp": "2026-12-19T01:34:02.067Z",
+      "gpt": "Ich mache Yoga, um mich zu entspannen, doch beim herabschauenden Hund hat mein Hund mich angeknabbert – er dachte, ich wär‘ ein Leckerbissen.",
+      "qwen": "Im Yoga-Kurs sagt die Trainerin: „Atme tief ein.“ Ich: „So weiter, ich bin schon nah am Ertrinken.“",
+      "archive": "Nach der Wanderung zeigt meine Uhr 20.000 Schritte. Mein Freund zeigt auf die Gondel und sagt: „Runter fahren wir natürlich.“"
     }
   ]
 }
