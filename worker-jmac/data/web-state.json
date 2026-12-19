@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-28T03:50:31.778Z",
-      "gpt": "Ich klopfe beim Nachbarn an, weil die Heizung im Flur zu laut ist – er öffnet die Tür, schaltet den Thermostat aus und sagt: „Stille!“",
-      "qwen": "Ich frage den Nachbarn, ob er die Party hört. Er schaltet den Fernseher auf lauter.",
-      "archive": "Beim Hausmeister beschwere ich mich über die quietschende Haustür. Er sagt: „Dann weiß wenigstens jeder, wer zu spät kommt.“"
-    },
-    {
       "timestamp": "2026-11-28T12:29:24.696Z",
       "gpt": "Im Supermarkt fragt die Kassiererin: „Möchten Sie eine Tüte?“ Der Kunde lächelt: „Nur, wenn Sie mir den Wochenmarkt im Angebot zeigen.“",
       "qwen": "Ich habe die Tomaten auf dem Wochenmarkt probiert. Sie schmeckten wie ein Supermarkt.",
@@ -300,6 +294,12 @@
       "gpt": "Ich mache Yoga, um mich zu entspannen, doch beim herabschauenden Hund hat mein Hund mich angeknabbert – er dachte, ich wär‘ ein Leckerbissen.",
       "qwen": "Im Yoga-Kurs sagt die Trainerin: „Atme tief ein.“ Ich: „So weiter, ich bin schon nah am Ertrinken.“",
       "archive": "Nach der Wanderung zeigt meine Uhr 20.000 Schritte. Mein Freund zeigt auf die Gondel und sagt: „Runter fahren wir natürlich.“"
+    },
+    {
+      "timestamp": "2026-12-19T06:54:54.767Z",
+      "gpt": "Ich rufe beim Kundendienst: „Mein Paket ist zu spät.“ Sie fragt: „Haben Sie es schon geöffnet?“ – Nein, es wartet noch im Briefkasten.",
+      "qwen": "Der Kurier drückt mir das Paket in die Hand: „Bitte hier unterschreiben.“\nIch schnappe nach der Signatur: „Alles gut?“",
+      "archive": "Das Ersatzteil kommt laut Kundendienst morgen. Seit vier E-Mails ist es immer noch derselbe morgige Tag."
     }
   ]
 }
