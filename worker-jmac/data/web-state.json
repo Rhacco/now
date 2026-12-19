@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-29T09:22:37.738Z",
-      "gpt": "Im Café fragt die Kellnerin: „Möchten Sie lieber einen Cappuccino oder einen Espresso?“ Der Kunde meint: „Einen Kaffee, bitte – ich bin gerade im Restaurant.“",
-      "qwen": "Ich bestellte im Restaurant: „Das Schnitzel ohne Panade.“\nDie Köchin schaute mich an: „Dann ist es ein Fleischstück.“",
-      "archive": "In der Pizzeria sagt mein Freund, er sei satt. Als der Kellner die Reste einpacken will, zieht mein Freund den Karton wortlos zu sich."
-    },
-    {
       "timestamp": "2026-11-29T18:03:18.358Z",
       "gpt": "Im Wartezimmer fragt die Patientin: „Wie lange dauert das Rezept?“ Die Apotheke ruft: „Nur noch fünf Minuten, bis Sie das Rezept unterschreiben.“",
       "qwen": "Ich wartete drei Stunden in der Praxis.\nDer Apotheker sagte, mein Rezept sei abgelaufen.",
@@ -300,6 +294,12 @@
       "gpt": "Beim Yoga-Workshop fragt die Lehrerin: „Wer kann die Katze strecken?“ – Der Hund bellt und macht den herabschauenden Hund.",
       "qwen": "Ich will ab morgen nur noch Yoga machen. Dafür habe ich heute schon den ganzen Tag auf dem Sofa liegend den Fernseher angestarrt.",
       "archive": "Im Tanzkurs sagt die Lehrerin: „Nur einer führt.“ Mein Partner schaut mich an, und wir melden uns beide freiwillig."
+    },
+    {
+      "timestamp": "2026-12-19T23:22:29.279Z",
+      "gpt": "Beim Familienessen fragt die Mutter: „Warum hast du den Müll nicht rausgebracht?“ Der Sohn lächelt: „Ich dachte, du hast den Kuchen schon weggeschmissen.“",
+      "qwen": "Ich fragte die Kinder, wer das Fenster zerbrochen hat. Die Stille sagte mehr als jedes Wort.",
+      "archive": "Zu Hause teilen wir uns die Hausarbeit gerecht. Ich mache die Liste, mein Partner erklärt, warum sie ungerecht ist."
     }
   ]
 }
