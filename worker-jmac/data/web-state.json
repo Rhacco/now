@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-28T20:29:47.722Z",
-      "gpt": "Der Paketbote klingelt, ich öffne die Tür und sage: „Ich habe ein Paket für Sie.“ Er schaut verwirrt: „Ich bin der Kundendienst.“",
-      "qwen": "Der Kurier fragt: „Ist jemand zu Hause?“\nIch rufe: „Nein, aber ich bin es.“",
-      "archive": "Die Hotline sagt: „Sie sind der Nächste.“ Ich traue mich inzwischen nicht mehr zu fragen, in welchem Monat."
-    },
-    {
       "timestamp": "2026-11-29T01:33:36.128Z",
       "gpt": "Ich mache Yoga, um mich zu entspannen, doch beim herabschauenden Hund entdeckt meine Katze die Decke und rollt sich wie ein Ball darauf.",
       "qwen": "Ich dachte, beim Yoga schmilzt der Stress. Stattdessen habe ich nur den Schweiß meiner Mitbewohner abgewischt.",
@@ -300,6 +294,12 @@
       "gpt": "Im Wartezimmer fragt die Krankenschwester: „Wie fühlen Sie sich?“ – „Wie ein Rezept, das nie ausgegeben wird.“",
       "qwen": "„Ich habe Diabetes“, sage ich. Der Arzt starrt mich an: „Dann nehmen Sie doch keine Tabletten mehr, die haben Sie ja schon.“",
       "archive": "Beim Augenarzt soll ich die Buchstaben an der Wand vorlesen. Ich sage: „Die auf dem Schild mit dem Notausgang?“"
+    },
+    {
+      "timestamp": "2026-12-19T17:29:41.415Z",
+      "gpt": "Im Wartezimmer fragt die Ärztin: „Wie lange haben Sie schon Schmerzen?“ Der Patient schaut auf die Rezeptur im Apothekenregal und meint: „Seit gestern.“",
+      "qwen": "Der Arzt sagt: „Sie müssen täglich eine Tablette nehmen.“\nIch frage: „Und was passiert, wenn ich die vergesse?“\nEr antwortet: „Dann schwimmt Ihr Auto auf der Donau.\"",
+      "archive": "Die Sprechstundenhilfe fragt, ob ich einen Termin habe. Ich sage ja, und sie antwortet: „Schön, dann sind wir uns schon mal einig.“"
     }
   ]
 }
