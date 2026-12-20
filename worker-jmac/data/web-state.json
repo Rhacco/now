@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-11-30T21:11:22.815Z",
-      "gpt": "Im Museum fragt die Bibliothekarin: „Darf ich das Bild ausleihen?“ Der Kurator antwortet: „Nur, wenn Sie es zurückschreiben.“",
-      "qwen": "Im Museum fragte ich: „Darf ich hier essen?“ Der Wächter nickte streng. Ich biss in den Marmorbalken.",
-      "archive": "In der Bibliothek lasse ich aus Versehen ein Buch fallen. So viel Aufmerksamkeit habe ich mit Literatur noch nie bekommen."
-    },
-    {
       "timestamp": "2026-12-01T09:56:48.016Z",
       "gpt": "Ich wollte beim Kochen das Rezept per App öffnen, doch das Handy schlug Alarm: „Achtung, du hast das Wasser schon zum Kochen gebracht!“",
       "qwen": "Smartphone: „Ladevorgang zu 91 % abgeschlossen.“\nIch: „Und die letzten neun?“",
@@ -300,6 +294,12 @@
       "gpt": "Im Zug fragt die Durchsage nach dem nächsten Halt – ich antworte: „Ich fahr gerade zum Flughafen, aber mein Sitzplatz ist im Bus.“",
       "qwen": "Ich fragte die Taxifahrerin, ob sie mich zur U-Bahn bringt. Sie lachte: „Nein, sonst fahre ich ja nie mehr.“",
       "archive": "Der Fahrlehrer sagt: „Jetzt bitte ganz entspannt einparken.“ Hinter mir bildet sich eine Schlange, die offenbar dieselbe Übung macht."
+    },
+    {
+      "timestamp": "2026-12-20T18:37:05.811Z",
+      "gpt": "Ich frage den Kassierer, ob das Brot noch frisch ist, und er meint: „Klar, ich habe es gerade erst aus dem Ofen des Kundenservice gerettet.“",
+      "qwen": "„Haben Sie Regenschirmversicherung?“ „Nee, ist nur der Regenschirm, die Versicherung gibt’s bei der Versicherung.“",
+      "archive": "Im Möbelgeschäft steht „Einfache Selbstmontage“. Als die Kassiererin den Aufbauservice anbietet, bin ich plötzlich sehr offen für Weiterbildung."
     }
   ]
 }
