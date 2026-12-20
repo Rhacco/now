@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-01T09:56:48.016Z",
-      "gpt": "Ich wollte beim Kochen das Rezept per App öffnen, doch das Handy schlug Alarm: „Achtung, du hast das Wasser schon zum Kochen gebracht!“",
-      "qwen": "Smartphone: „Ladevorgang zu 91 % abgeschlossen.“\nIch: „Und die letzten neun?“",
-      "archive": "Mein Handy zeigt die Bildschirmzeit von gestern an. Ich halte die Zahl für falsch und überprüfe sie zwanzig Minuten lang."
-    },
-    {
       "timestamp": "2026-12-02T07:41:42.591Z",
       "gpt": "Erst beim Yoga versucht er, die Katze zu strecken – sie liegt nur faul da und schnurrt.",
       "qwen": "Ich ging eine Stunde meditieren.\nAuf dem Laufband.",
@@ -300,6 +294,12 @@
       "gpt": "Ich frage den Kassierer, ob das Brot noch frisch ist, und er meint: „Klar, ich habe es gerade erst aus dem Ofen des Kundenservice gerettet.“",
       "qwen": "„Haben Sie Regenschirmversicherung?“ „Nee, ist nur der Regenschirm, die Versicherung gibt’s bei der Versicherung.“",
       "archive": "Im Möbelgeschäft steht „Einfache Selbstmontage“. Als die Kassiererin den Aufbauservice anbietet, bin ich plötzlich sehr offen für Weiterbildung."
+    },
+    {
+      "timestamp": "2026-12-20T21:54:53.624Z",
+      "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich: „Im Kurs 'Wie man den Chef überlistet', natürlich.“",
+      "qwen": "Im Vorstellungsgespräch fragte der Chef nach meinen Stärken. Ich antwortete zögerlich: „Ich bin extrem diszipliniert.“",
+      "archive": "Die Personalchefin fragt nach meinen Schwächen. Ich sage: „Ich nehme Fragen manchmal zu wörtlich“, und bitte sie um ein Beispiel."
     }
   ]
 }
