@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-04T06:59:20.947Z",
-      "gpt": "Im Café bestellt ich einen Cappuccino, doch die Barista fragt: „Möchten Sie Milch oder Sahne?“ – Ich: „Nein, ich will nur den Schaum, weil ich ein Wolkenfischer bin.“",
-      "qwen": "Ich fragte im Restaurant: „Ist das Schnitzel echt?“\n„Ja,“ sagte der Kellner. „Deswegen schmeckt's auch so.“",
-      "archive": "Im Café bestelle ich den kleinsten Kaffee. Der Barista stellt drei Becher hin und zeigt auf den mittleren."
-    },
-    {
       "timestamp": "2026-12-04T15:50:03.092Z",
       "gpt": "Im Supermarkt fragt die Kassiererin: „Möchten Sie die Tüte?“ Auf dem Wochenmarkt sagt der Verkäufer: „Nur, wenn Sie das Gemüse selbst tragen.“",
       "qwen": "Im Supermarkt hat alles einen Code. Auf dem Wochenmarkt hat der Bauer einen Hund.",
@@ -300,6 +294,12 @@
       "gpt": "Im Zug zum Strand fragt die Oma: „Wie lange dauert die Fahrt noch?“ Der Schaffner grinste: „Bis wir ankommen, haben Sie schon Sand im Koffer.“",
       "qwen": "Erstflug mit dem Heißluftballon. „Ich bin eigentlich schwindelig“, flüstert der Korbgenosse. „Mach dir keine Sorgen“, antwortet der Pilot. „Wir sind erst auf drei Metern.“",
       "archive": "Auf der Wanderkarte steht „Leichte Tour“. Direkt daneben liegt ein Flyer der Bergrettung; ich nehme sicherheitshalber beides mit."
+    },
+    {
+      "timestamp": "2026-12-21T16:39:37.451Z",
+      "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ Ich antworte: „Im nächsten Kurs, weil ich bis dahin endlich den Lebenslauf schreiben kann.“",
+      "qwen": "Im Vorstellungsgespräch fragte ich nach Weiterbildungsmöglichkeiten. Der Chef lächelte und zeigte auf den Stapel akuter To-do-Listen vor sich.",
+      "archive": "Mein Lebenslauf soll lückenlos sein. Bei den drei Monaten Auszeit schreibe ich jetzt: „Erfolgreich nicht erreichbar gewesen.“"
     }
   ]
 }
