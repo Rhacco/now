@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-04T15:50:03.092Z",
-      "gpt": "Im Supermarkt fragt die Kassiererin: „Möchten Sie die Tüte?“ Auf dem Wochenmarkt sagt der Verkäufer: „Nur, wenn Sie das Gemüse selbst tragen.“",
-      "qwen": "Im Supermarkt hat alles einen Code. Auf dem Wochenmarkt hat der Bauer einen Hund.",
-      "archive": "An der Expresskasse steht „Maximal zehn Artikel“. Der Mann vor mir zählt seine zwölf identischen Joghurts als einen."
-    },
-    {
       "timestamp": "2026-12-04T22:48:15.662Z",
       "gpt": "Mama ruft: „Kinder, macht das Licht aus!“ – Ich schalte den Schalter, doch das Haus bleibt dunkel, weil wir im Keller wohnen.",
       "qwen": "Die Oma fragt, wer das Ei gekocht hat.\n„Ich“, sage ich.\nDann fragt sie: „Und wer hat es gefunden?“",
@@ -300,6 +294,12 @@
       "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ Ich antworte: „Im nächsten Kurs, weil ich bis dahin endlich den Lebenslauf schreiben kann.“",
       "qwen": "Im Vorstellungsgespräch fragte ich nach Weiterbildungsmöglichkeiten. Der Chef lächelte und zeigte auf den Stapel akuter To-do-Listen vor sich.",
       "archive": "Mein Lebenslauf soll lückenlos sein. Bei den drei Monaten Auszeit schreibe ich jetzt: „Erfolgreich nicht erreichbar gewesen.“"
+    },
+    {
+      "timestamp": "2026-12-21T23:15:41.667Z",
+      "gpt": "Ich rufe den Kundendienst, weil das Paket schon wieder im falschen Haus liegt. Die Stimme sagt: „Keine Sorge, das ist unser neuer Lieferservice – Überraschungspaket.“",
+      "qwen": "Der Kurier fragte: „Ist das Ihr Paket?“\n„Nein, das ist mein Herz“, sagte ich, als er die Kiste zerdrückte.",
+      "archive": "Die Hotline sagt: „Sie sind der Nächste.“ Ich traue mich inzwischen nicht mehr zu fragen, in welchem Monat."
     }
   ]
 }
