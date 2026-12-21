@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-03T09:27:31.532Z",
-      "gpt": "Ich bestelle im Café einen Cappuccino, doch die Barista fragt: „Möchten Sie dazu einen Kochkurs?“ Ich antworte: „Nur, wenn er gratis ist.“",
-      "qwen": "Im Café fragte ich: „Ist das hier hausgemacht?“ Der Kellner seufzte: „Ja, vom Hauspapa.“",
-      "archive": "Die Kellnerin fragt, ob ich noch einen Kaffee möchte. Ich sage nein, dann kommt die Rechnung und plötzlich brauche ich doch einen."
-    },
-    {
       "timestamp": "2026-12-04T06:59:20.947Z",
       "gpt": "Im Café bestellt ich einen Cappuccino, doch die Barista fragt: „Möchten Sie Milch oder Sahne?“ – Ich: „Nein, ich will nur den Schaum, weil ich ein Wolkenfischer bin.“",
       "qwen": "Ich fragte im Restaurant: „Ist das Schnitzel echt?“\n„Ja,“ sagte der Kellner. „Deswegen schmeckt's auch so.“",
@@ -300,6 +294,12 @@
       "gpt": "Ich stehe am Supermarkt, warte auf die Kasse, und plötzlich ruft die Kassiererin: „Entschuldigung, hier gibt’s nur Sonderangebote – wir haben nur noch das Wort ‚Preis‘!“",
       "qwen": "Auf dem Wochenmarkt fragt der Bauer: „Sind die Tomaten reif?“ Der Kunde nickt: „Ja, aber im Supermarkt sind sie immer rot.“",
       "archive": "Vor dem Kühlregal sucht ein Mann die Butter. Ich zeige sie ihm, und er sagt: „Danke, jetzt kann ich meiner Frau wieder widersprechen.“"
+    },
+    {
+      "timestamp": "2026-12-21T06:54:50.970Z",
+      "gpt": "Im Zug zum Strand fragt die Oma: „Wie lange dauert die Fahrt noch?“ Der Schaffner grinste: „Bis wir ankommen, haben Sie schon Sand im Koffer.“",
+      "qwen": "Erstflug mit dem Heißluftballon. „Ich bin eigentlich schwindelig“, flüstert der Korbgenosse. „Mach dir keine Sorgen“, antwortet der Pilot. „Wir sind erst auf drei Metern.“",
+      "archive": "Auf der Wanderkarte steht „Leichte Tour“. Direkt daneben liegt ein Flyer der Bergrettung; ich nehme sicherheitshalber beides mit."
     }
   ]
 }
