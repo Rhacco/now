@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-02T07:41:42.591Z",
-      "gpt": "Erst beim Yoga versucht er, die Katze zu strecken – sie liegt nur faul da und schnurrt.",
-      "qwen": "Ich ging eine Stunde meditieren.\nAuf dem Laufband.",
-      "archive": "Beim Fitnesskurs sollen wir in unserem eigenen Tempo trainieren. Jetzt steht die Trainerin neben mir und fragt, ob ich überhaupt angefangen habe."
-    },
-    {
       "timestamp": "2026-12-03T09:27:31.532Z",
       "gpt": "Ich bestelle im Café einen Cappuccino, doch die Barista fragt: „Möchten Sie dazu einen Kochkurs?“ Ich antworte: „Nur, wenn er gratis ist.“",
       "qwen": "Im Café fragte ich: „Ist das hier hausgemacht?“ Der Kellner seufzte: „Ja, vom Hauspapa.“",
@@ -300,6 +294,12 @@
       "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich: „Im Kurs 'Wie man den Chef überlistet', natürlich.“",
       "qwen": "Im Vorstellungsgespräch fragte der Chef nach meinen Stärken. Ich antwortete zögerlich: „Ich bin extrem diszipliniert.“",
       "archive": "Die Personalchefin fragt nach meinen Schwächen. Ich sage: „Ich nehme Fragen manchmal zu wörtlich“, und bitte sie um ein Beispiel."
+    },
+    {
+      "timestamp": "2026-12-21T00:55:01.594Z",
+      "gpt": "Ich stehe am Supermarkt, warte auf die Kasse, und plötzlich ruft die Kassiererin: „Entschuldigung, hier gibt’s nur Sonderangebote – wir haben nur noch das Wort ‚Preis‘!“",
+      "qwen": "Auf dem Wochenmarkt fragt der Bauer: „Sind die Tomaten reif?“ Der Kunde nickt: „Ja, aber im Supermarkt sind sie immer rot.“",
+      "archive": "Vor dem Kühlregal sucht ein Mann die Butter. Ich zeige sie ihm, und er sagt: „Danke, jetzt kann ich meiner Frau wieder widersprechen.“"
     }
   ]
 }
