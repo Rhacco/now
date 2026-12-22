@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-05T03:53:56.991Z",
-      "gpt": "Im Zug zum Strand fragt ich die Mitreisende, ob sie das Wetter checken kann – sie zeigt auf das Fenster und sagt: „Da ist schon Sonne.“",
-      "qwen": "Auf dem Berggipfel atme ich tief ein. Mein Freund fragt: „Warum so schwer?“",
-      "archive": "An der Hotelrezeption fragt man, ob wir Meerblick möchten. Mein Partner sagt: „Nein danke, das Meer haben wir gestern schon gesehen.“"
-    },
-    {
       "timestamp": "2026-12-05T12:54:22.421Z",
       "gpt": "Im Museum fragt die Bibliothekarin: „Darf ich den Film hier ausleihen?“ Der Kurator lächelt: „Nur, wenn Sie das Skript zurückgeben.“",
       "qwen": "Im Museum wurde ich fürs Flüstern rausgeschmissen,\nim Kino fürs Reden,\nin der Bibliothek aber fürs Schweigen.",
@@ -300,6 +294,12 @@
       "gpt": "Im Zug fragt der Fahrgast nach dem nächsten Halt, die Durchsage: „Bitte bleiben Sie sitzen – wir fahren gleich weiter.“ Der Fahrer des Zuges ist ein Taxifahrer.",
       "qwen": "Ich steige aus dem Taxi aus, nur um festzustellen, dass mein Auto direkt vor der Tür parkt.",
       "archive": "Im Parkhaus fotografiere ich die Nummer meines Stellplatzes. Beim Suchen merke ich, dass ich die Nummer des Parkhauses fotografiert habe."
+    },
+    {
+      "timestamp": "2026-12-22T11:18:15.215Z",
+      "gpt": "Der Paketbote klingelt, ich öffne die Tür und er fragt: „Haben Sie das Rücksendeetikett?“, ich antworte: „Nur, wenn Sie das Paket zurückschicken.“",
+      "qwen": "Der Kurier fragt, ob ich ein Paket hinterlege. Ich sag ja, doch er legt es einfach vor meiner Wohnungstür ab.",
+      "archive": "Der Lieferdienst wollte wissen, wie er mein Haus erkennt. „An dem Menschen, der seit drei Stunden am Fenster steht.“"
     }
   ]
 }
