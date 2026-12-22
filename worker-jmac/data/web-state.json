@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-04T22:48:15.662Z",
-      "gpt": "Mama ruft: „Kinder, macht das Licht aus!“ – Ich schalte den Schalter, doch das Haus bleibt dunkel, weil wir im Keller wohnen.",
-      "qwen": "Die Oma fragt, wer das Ei gekocht hat.\n„Ich“, sage ich.\nDann fragt sie: „Und wer hat es gefunden?“",
-      "archive": "Mein Bruder sagt, er sei der unkomplizierteste Mensch der Familie. Er hat dafür eigens ein Familientreffen einberufen."
-    },
-    {
       "timestamp": "2026-12-05T03:53:56.991Z",
       "gpt": "Im Zug zum Strand fragt ich die Mitreisende, ob sie das Wetter checken kann – sie zeigt auf das Fenster und sagt: „Da ist schon Sonne.“",
       "qwen": "Auf dem Berggipfel atme ich tief ein. Mein Freund fragt: „Warum so schwer?“",
@@ -300,6 +294,12 @@
       "gpt": "Ich rufe den Kundendienst, weil das Paket schon wieder im falschen Haus liegt. Die Stimme sagt: „Keine Sorge, das ist unser neuer Lieferservice – Überraschungspaket.“",
       "qwen": "Der Kurier fragte: „Ist das Ihr Paket?“\n„Nein, das ist mein Herz“, sagte ich, als er die Kiste zerdrückte.",
       "archive": "Die Hotline sagt: „Sie sind der Nächste.“ Ich traue mich inzwischen nicht mehr zu fragen, in welchem Monat."
+    },
+    {
+      "timestamp": "2026-12-22T03:58:18.151Z",
+      "gpt": "Im Zug fragt der Fahrgast nach dem nächsten Halt, die Durchsage: „Bitte bleiben Sie sitzen – wir fahren gleich weiter.“ Der Fahrer des Zuges ist ein Taxifahrer.",
+      "qwen": "Ich steige aus dem Taxi aus, nur um festzustellen, dass mein Auto direkt vor der Tür parkt.",
+      "archive": "Im Parkhaus fotografiere ich die Nummer meines Stellplatzes. Beim Suchen merke ich, dass ich die Nummer des Parkhauses fotografiert habe."
     }
   ]
 }
