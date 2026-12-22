@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-05T21:07:21.469Z",
-      "gpt": "Mama ruft: „Wer hat das letzte Stück Kuchen genommen?“ – Der Hund bellt: „Ich habe nur den Teller geklaut, den Kuchen habe ich nicht gekostet.“",
-      "qwen": "Meine Frau schimpft immer: „Essen wird hier nicht mit der Hand gegessen!“\nAlso benutzte ich endlich die Gabel.",
-      "archive": "Beim Spieleabend erklärt meine Schwester die Regeln. Sobald sie verliert, kommt eine Regel dazu, die sie leider vergessen hatte."
-    },
-    {
       "timestamp": "2026-12-06T02:18:32.017Z",
       "gpt": "Im Zug vergleicht der Pendler seine Verspätungen mit dem Bus, das Taxi mit dem Auto – bis er merkt, dass er nur im Stau steht.",
       "qwen": "Ich warte seit einer Stunde auf den Bus. Der Fahrer winkt mich fröhlich ein, während er mir erklärt: „Der fährt erst morgen um acht.“",
@@ -300,6 +294,12 @@
       "gpt": "Ich bestelle im Café einen Cappuccino, doch die Barista fragt: „Möchten Sie ihn lieber mit einem Schuss Espresso oder mit einem Schuss Geld?“",
       "qwen": "Ich frage im Café: „Gibt es das ohne Zucker?“ Die Barista lacht: „Ja, dann ist’s nur noch heißes Wasser.“",
       "archive": "Im Restaurant fragt der Kellner, ob wir einen Anlass feiern. „Ja, wir haben endlich eine Reservierung bekommen.“"
+    },
+    {
+      "timestamp": "2026-12-22T22:57:11.565Z",
+      "gpt": "Im Supermarkt frage ich nach Bio‑Eiern, die Verkäuferin lacht und reicht mir ein Huhn. Auf dem Wochenmarkt kaufe ich das Huhn, weil es günstiger ist.",
+      "qwen": "Ich fragte den Wochenmarkt-Tomatenbäuerin, ob die Tomaten bio sind. Sie zuckte mit den Schultern: „Bio? Hier ist alles nur halb so groß wie im Supermarkt.“",
+      "archive": "Am Wochenmarkt will ich nur ein paar Kartoffeln. Der Händler hält mir eine Tüte hin und fragt: „Für wie viele Leute kochen Sie oder für wie viele Winter?“"
     }
   ]
 }
