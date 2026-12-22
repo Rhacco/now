@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-05T12:54:22.421Z",
-      "gpt": "Im Museum fragt die Bibliothekarin: „Darf ich den Film hier ausleihen?“ Der Kurator lächelt: „Nur, wenn Sie das Skript zurückgeben.“",
-      "qwen": "Im Museum wurde ich fürs Flüstern rausgeschmissen,\nim Kino fürs Reden,\nin der Bibliothek aber fürs Schweigen.",
-      "archive": "In der Bibliothek fragt mich eine Frau, ob der Stuhl neben mir frei ist. Ich nicke, und sie trägt ihn weg."
-    },
-    {
       "timestamp": "2026-12-05T21:07:21.469Z",
       "gpt": "Mama ruft: „Wer hat das letzte Stück Kuchen genommen?“ – Der Hund bellt: „Ich habe nur den Teller geklaut, den Kuchen habe ich nicht gekostet.“",
       "qwen": "Meine Frau schimpft immer: „Essen wird hier nicht mit der Hand gegessen!“\nAlso benutzte ich endlich die Gabel.",
@@ -300,6 +294,12 @@
       "gpt": "Der Paketbote klingelt, ich öffne die Tür und er fragt: „Haben Sie das Rücksendeetikett?“, ich antworte: „Nur, wenn Sie das Paket zurückschicken.“",
       "qwen": "Der Kurier fragt, ob ich ein Paket hinterlege. Ich sag ja, doch er legt es einfach vor meiner Wohnungstür ab.",
       "archive": "Der Lieferdienst wollte wissen, wie er mein Haus erkennt. „An dem Menschen, der seit drei Stunden am Fenster steht.“"
+    },
+    {
+      "timestamp": "2026-12-22T18:02:45.393Z",
+      "gpt": "Ich bestelle im Café einen Cappuccino, doch die Barista fragt: „Möchten Sie ihn lieber mit einem Schuss Espresso oder mit einem Schuss Geld?“",
+      "qwen": "Ich frage im Café: „Gibt es das ohne Zucker?“ Die Barista lacht: „Ja, dann ist’s nur noch heißes Wasser.“",
+      "archive": "Im Restaurant fragt der Kellner, ob wir einen Anlass feiern. „Ja, wir haben endlich eine Reservierung bekommen.“"
     }
   ]
 }
