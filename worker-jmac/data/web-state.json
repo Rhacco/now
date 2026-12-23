@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-07T00:49:10.937Z",
-      "gpt": "Ich füllte das Fundbüro-Formular aus, doch das verlorene Formular blieb im Tresor – jetzt sucht die Behörde nach dem Formular, das nie existierte.",
-      "qwen": "Ich habe den Schlüssel im Fundbüro abgegeben. Jetzt brauche ich die Empfangsbestätigung, um ihn zu holen.",
-      "archive": "Am Schalter heißt es: „Das geht nur mit Termin.“ Ich frage nach einem Termin, und die Mitarbeiterin sagt: „Dafür sind Sie hier falsch.“"
-    },
-    {
       "timestamp": "2026-12-07T09:05:47.750Z",
       "gpt": "Ich frage im Elektrofachmarkt nach einer energiesparenden Glühbirne, der Verkäufer meint: „Klar, die haben wir im Sonderangebot – 100 Euro, weil sie nie leuchtet.“",
       "qwen": "Im Supermarkt fragt mich die Kassiererin: „Kartonnierbeutel?“ Ich sage: „Nein, ich bin kein Kartonnier.“",
@@ -300,6 +294,12 @@
       "gpt": "Mama fragt: „Wer hat den letzten Keks genommen?“ Papa antwortet: „Ich nicht, das war unser neuer Familienhund – er hat jetzt schon Zähne.“",
       "qwen": "Mein Vater sagt, wir müssen öfter zusammen essen. Er meint damit das Mittagessen, das ich ihm seit drei Jahren täglich vorbeibringe.",
       "archive": "Beim Spieleabend erklärt meine Schwester die Regeln. Sobald sie verliert, kommt eine Regel dazu, die sie leider vergessen hatte."
+    },
+    {
+      "timestamp": "2026-12-23T21:58:04.721Z",
+      "gpt": "Im Museum flüstert ein Besucher: „Hier gibt’s keine Popcorn‑Pause.“ Im Kino ruft er: „Leise, ich will das Museum nicht stören!“",
+      "qwen": "Ich ging ins Kino, doch der Vorführer zeigte nur leere Regale.\nEs stellte sich heraus, ich war im Museum.",
+      "archive": "Im Museum erklärt mein Freund begeistert eine moderne Skulptur. Erst als ich die Beschriftung lese, merken wir, dass es der Feuerlöscherkasten ist."
     }
   ]
 }
