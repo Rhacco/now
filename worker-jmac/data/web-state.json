@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-06T10:36:28.753Z",
-      "gpt": "Im Fundbüro fragt die Angestellte: „Haben Sie das Formular ausgefüllt?“ Der Besucher zeigt ihr sein Handy: „Ich habe das Formular gerade per App verloren.“",
-      "qwen": "Ich habe die Fundsache gemeldet, doch der Beamte verlangt nun das Formular 7b in dreifacher Ausfertigung in Blau.",
-      "archive": "Für die Anmeldung verlangt das Amt eine Bestätigung des Vermieters. Er schreibt: „Ja, sie wohnt hier, und die Heizung ist immer noch kaputt.“"
-    },
-    {
       "timestamp": "2026-12-06T18:52:05.370Z",
       "gpt": "Im Meeting fragt der Chef: „Wie steht’s mit den Zahlen?“ Der Praktikant antwortet: „Im Excel‑Sheet, aber das ist nur ein Screenshot von meinem Kaffeebecher.“",
       "qwen": "Der Chef fragte, ob wir die Deadline schaffen. Wir nickten stur und schlugen vor, den Kalender einfach auf 2030 zu legen.",
@@ -300,6 +294,12 @@
       "gpt": "Ich habe meiner Nachbarin das neue Klingelsignal gezeigt – jetzt klingelt sie jedes Mal, wenn ihr Kühlschrank piept.",
       "qwen": "Ich frag Nachbarn, wer die Wand durchschlagen hat. Er lacht, zeigt auf mich und sagt: „Du, ich wohn doch hier.“",
       "archive": "Die Vermieterin nannte den Balkon „gemütlich“. Jetzt weiß ich, dass sie meinte: Wenn zwei Leute draufstehen, müssen sie sich mögen."
+    },
+    {
+      "timestamp": "2026-12-23T10:07:42.518Z",
+      "gpt": "Der Paketbote klingelt, ich öffne die Tür, und er fragt: „Haben Sie das Rücksendeetikett für meine Gehaltserhöhung?“",
+      "qwen": "Der Kurier fragt, ob ich mit „Müller“ einverstanden bin. Ich zeige bloß auf meine eigene Nase.",
+      "archive": "Die Zustell-App meldet: „Paket an einem sicheren Ort abgelegt.“ Nach drei Tagen vermute ich, dass der Ort auch vor mir sicher sein soll."
     }
   ]
 }
