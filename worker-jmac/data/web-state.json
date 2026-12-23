@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-06T02:18:32.017Z",
-      "gpt": "Im Zug vergleicht der Pendler seine Verspätungen mit dem Bus, das Taxi mit dem Auto – bis er merkt, dass er nur im Stau steht.",
-      "qwen": "Ich warte seit einer Stunde auf den Bus. Der Fahrer winkt mich fröhlich ein, während er mir erklärt: „Der fährt erst morgen um acht.“",
-      "archive": "Beim Einsteigen fragt der Busfahrer nach meinem Ticket. Er sagt: „Der ist für morgen“, und ich bin beeindruckt von meiner Pünktlichkeit."
-    },
-    {
       "timestamp": "2026-12-06T10:36:28.753Z",
       "gpt": "Im Fundbüro fragt die Angestellte: „Haben Sie das Formular ausgefüllt?“ Der Besucher zeigt ihr sein Handy: „Ich habe das Formular gerade per App verloren.“",
       "qwen": "Ich habe die Fundsache gemeldet, doch der Beamte verlangt nun das Formular 7b in dreifacher Ausfertigung in Blau.",
@@ -300,6 +294,12 @@
       "gpt": "Im Supermarkt frage ich nach Bio‑Eiern, die Verkäuferin lacht und reicht mir ein Huhn. Auf dem Wochenmarkt kaufe ich das Huhn, weil es günstiger ist.",
       "qwen": "Ich fragte den Wochenmarkt-Tomatenbäuerin, ob die Tomaten bio sind. Sie zuckte mit den Schultern: „Bio? Hier ist alles nur halb so groß wie im Supermarkt.“",
       "archive": "Am Wochenmarkt will ich nur ein paar Kartoffeln. Der Händler hält mir eine Tüte hin und fragt: „Für wie viele Leute kochen Sie oder für wie viele Winter?“"
+    },
+    {
+      "timestamp": "2026-12-23T03:11:46.617Z",
+      "gpt": "Ich habe meiner Nachbarin das neue Klingelsignal gezeigt – jetzt klingelt sie jedes Mal, wenn ihr Kühlschrank piept.",
+      "qwen": "Ich frag Nachbarn, wer die Wand durchschlagen hat. Er lacht, zeigt auf mich und sagt: „Du, ich wohn doch hier.“",
+      "archive": "Die Vermieterin nannte den Balkon „gemütlich“. Jetzt weiß ich, dass sie meinte: Wenn zwei Leute draufstehen, müssen sie sich mögen."
     }
   ]
 }
