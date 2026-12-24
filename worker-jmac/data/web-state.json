@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-07T09:05:47.750Z",
-      "gpt": "Ich frage im Elektrofachmarkt nach einer energiesparenden Glühbirne, der Verkäufer meint: „Klar, die haben wir im Sonderangebot – 100 Euro, weil sie nie leuchtet.“",
-      "qwen": "Im Supermarkt fragt mich die Kassiererin: „Kartonnierbeutel?“ Ich sage: „Nein, ich bin kein Kartonnier.“",
-      "archive": "Der Uhrmacher fragt, seit wann meine Uhr stehen geblieben ist. Ich sage: „Genau das wollte ich von Ihnen wissen.“"
-    },
-    {
       "timestamp": "2026-12-07T22:46:38.891Z",
       "gpt": "Im Meeting fragt der Chef: „Wer hat die Präsentation fertig?“ Ich hebe die Hand, zeige auf den leeren Projektor und sage: „Ich habe sie gerade abgeschaltet.“",
       "qwen": "Am Montag steht „Retrospektive“ auf dem Plan.\nIch warte noch auf meine eigene Vergangenheit.",
@@ -300,6 +294,12 @@
       "gpt": "Im Museum flüstert ein Besucher: „Hier gibt’s keine Popcorn‑Pause.“ Im Kino ruft er: „Leise, ich will das Museum nicht stören!“",
       "qwen": "Ich ging ins Kino, doch der Vorführer zeigte nur leere Regale.\nEs stellte sich heraus, ich war im Museum.",
       "archive": "Im Museum erklärt mein Freund begeistert eine moderne Skulptur. Erst als ich die Beschriftung lese, merken wir, dass es der Feuerlöscherkasten ist."
+    },
+    {
+      "timestamp": "2026-12-24T02:21:29.315Z",
+      "gpt": "Ich öffne die Wetter-App, sehe Sonne, ziehe den Regenschirm aus – und merke, dass ich im Keller stehe.",
+      "qwen": "Ich habe den Akku auf 50 Prozent gesetzt, damit er lang hält. Jetzt schalte ich das Handy ein.",
+      "archive": "Die Wetter-App zeigt strahlende Sonne, während Regen ans Fenster schlägt. Offenbar wohnt sie in einer besseren Gegend."
     }
   ]
 }
