@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-07T22:46:38.891Z",
-      "gpt": "Im Meeting fragt der Chef: „Wer hat die Präsentation fertig?“ Ich hebe die Hand, zeige auf den leeren Projektor und sage: „Ich habe sie gerade abgeschaltet.“",
-      "qwen": "Am Montag steht „Retrospektive“ auf dem Plan.\nIch warte noch auf meine eigene Vergangenheit.",
-      "archive": "Für das Teamfoto sollten alle natürlich wirken. Niemand wusste, wie man das macht, solange der Chef zusieht."
-    },
-    {
       "timestamp": "2026-12-08T07:55:04.061Z",
       "gpt": "Ich packe den alten Toaster ein, weil ich beim Ausmisten nichts wegwerfen will, das noch „aufgeheizt“ ist.",
       "qwen": "Ich habe beim Ausmisten eine Kiste voller alter Rechnungen gefunden.\nDann habe ich sie weggeworfen, damit sie mich nicht mehr ärgern.",
@@ -300,6 +294,12 @@
       "gpt": "Ich öffne die Wetter-App, sehe Sonne, ziehe den Regenschirm aus – und merke, dass ich im Keller stehe.",
       "qwen": "Ich habe den Akku auf 50 Prozent gesetzt, damit er lang hält. Jetzt schalte ich das Handy ein.",
       "archive": "Die Wetter-App zeigt strahlende Sonne, während Regen ans Fenster schlägt. Offenbar wohnt sie in einer besseren Gegend."
+    },
+    {
+      "timestamp": "2026-12-24T09:03:15.599Z",
+      "gpt": "Ich mache Yoga, um Stress abzubauen – bis mein Hund die „herabschauende Katze“ übernimmt und mich dabei fröhlich anstupst.",
+      "qwen": "Ich jogge schon seit einer Stunde. Nicht weg, sondern vor mir her.",
+      "archive": "Beim Radfahren fragt mein Freund, ob ich einen Helm brauche. Ich sehe auf die Strecke, die er ausgesucht hat, und frage nach einem zweiten."
     }
   ]
 }
