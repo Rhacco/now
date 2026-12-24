@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-08T07:55:04.061Z",
-      "gpt": "Ich packe den alten Toaster ein, weil ich beim Ausmisten nichts wegwerfen will, das noch „aufgeheizt“ ist.",
-      "qwen": "Ich habe beim Ausmisten eine Kiste voller alter Rechnungen gefunden.\nDann habe ich sie weggeworfen, damit sie mich nicht mehr ärgern.",
-      "archive": "Vor dem Umzug frage ich, wie viele Kartons wir brauchen. Mein Partner sagt: „Kommt darauf an, ob du deine Hobbys mitnehmen willst.“"
-    },
-    {
       "timestamp": "2026-12-08T20:02:13.023Z",
       "gpt": "Im Museum fragt die Bibliothekarin: „Kann ich das Gemälde ausleihen?“ Der Kurator antwortet: „Nur, wenn Sie es zurück ins Regal stellen.“",
       "qwen": "In der Bibliothek flüstert man, im Kino klopft man, im Museum starrt man.",
@@ -300,6 +294,12 @@
       "gpt": "Ich mache Yoga, um Stress abzubauen – bis mein Hund die „herabschauende Katze“ übernimmt und mich dabei fröhlich anstupst.",
       "qwen": "Ich jogge schon seit einer Stunde. Nicht weg, sondern vor mir her.",
       "archive": "Beim Radfahren fragt mein Freund, ob ich einen Helm brauche. Ich sehe auf die Strecke, die er ausgesucht hat, und frage nach einem zweiten."
+    },
+    {
+      "timestamp": "2026-12-24T16:23:42.717Z",
+      "gpt": "Im Zug zum Strand fragt ich nach dem nächsten Halt – die Durchsage: „Nächster Halt, Büro.“",
+      "qwen": "Frühstück im Bungalow: „Hast du die Treppe gesehen?“\n„Nein, ich bin noch nicht aufgestanden.“",
+      "archive": "An der Hotelrezeption fragt man, ob wir Meerblick möchten. Mein Partner sagt: „Nein danke, das Meer haben wir gestern schon gesehen.“"
     }
   ]
 }
