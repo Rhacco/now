@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-11T00:54:27.596Z",
-      "gpt": "Mama ruft: „Wer hat den letzten Keks genommen?“ Papa grinst, zieht die leere Packung hervor – er war der Keks‑versteckte Staubsauger.",
-      "qwen": "Mama sagt: „Das Baby ist endlich still!“ Ich frage froh: „Endlich?“ Sie seufzt: „Nee, ich hab’s eingewickelt.“",
-      "archive": "Beim Frühstück frage ich, wer die letzte Marmelade aufgebraucht hat. Alle wissen erstaunlich viel darüber, wer es nicht war."
-    },
-    {
       "timestamp": "2026-12-11T16:03:34.029Z",
       "gpt": "Im Fundbüro fragt die Angestellte: „Haben Sie das Formular ausgefüllt?“ Der Mann antwortet: „Nein, ich habe nur den verlorenen Kugelschreiber gefunden.“",
       "qwen": "Ich gab am Fundbüro den Namen des Funds an. Die Dame fragte: „Und wie heißt der Hund?“",
@@ -300,6 +294,12 @@
       "gpt": "Ich sortiere beim Umzug die Bücher nach Größe – plötzlich fragt mich mein Mann: „Warum liegt das Wörterbuch jetzt im Kühlschrank?“ Weil ich beim Ausmisten die Kapitel „Kühl“ gefunden habe.",
       "qwen": "Beim Ausmisten packt die Frau die verstaubte Vase ein. „Kannst du die bitte draußen lassen?“, ruft die Nachbarin.",
       "archive": "Beim Putzen finde ich hinter dem Schrank einen Ohrring. Er gehört mir nicht, und plötzlich ist Staub mein kleinstes Problem."
+    },
+    {
+      "timestamp": "2026-12-25T20:51:58.518Z",
+      "gpt": "Ich öffne die Wetter-App, um zu prüfen, ob ich Regenschirm brauche – die Meldung sagt: „Keine Verbindung zum Himmel, bitte später versuchen.“",
+      "qwen": "Mein Handy sucht partout nicht nach dem Weg, weil es partout nicht das Netz findet.",
+      "archive": "Meine Banking-App fragt, ob ich meine Ausgaben analysieren möchte. Ich tippe „Später“; wenigstens eine Entscheidung kostet mich nichts."
     }
   ]
 }
