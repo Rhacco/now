@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-09T18:30:00.841Z",
-      "gpt": "Ich öffne die Wetter‑App, weil ich Regen vermeiden will, und sehe sofort: „Achtung, Sturmwarnung – bitte Fenster schließen.“ Ich schaue nach draußen – es regnet drinnen.",
-      "qwen": "Mein Handy hat sich geweigert, das Passwort zu akzeptieren. Es meinte, ich hätte zu oft „richtig“ tippen mussen.",
-      "archive": "Die App fragt, ob sie mir Benachrichtigungen schicken darf. Ich tippe „Nein“, und fünf Minuten später fragt sie noch einmal."
-    },
-    {
       "timestamp": "2026-12-10T07:51:59.490Z",
       "gpt": "Im Zug zum Strand fragt ich die Sitznachbarin: „Welches Ziel haben wir?“ Sie lächelt: „Wir fahren gerade nach Hause.“",
       "qwen": "Auf der Bergwiese gähnt der Hund. Er hat die Wanderschuhe verwechselt.",
@@ -300,6 +294,12 @@
       "gpt": "Im Zug zum Strand fragt die Frau: „Warum haben wir keinen WLAN?“. Der Schaffner lächelt: „Wir fahren nach Kabeljau.“",
       "qwen": "Am Strand frage ich meinen Mann: „Was schenke ich dir?“ Er seufzt: „Nix. Hauptsache, du schweigst mal eine Stunde lang.“",
       "archive": "Bei der Stadtführung läuft mein Freund begeistert voraus. Nach einer Weile bittet ihn der Stadtführer, uns doch bitte nicht zu verlieren."
+    },
+    {
+      "timestamp": "2026-12-25T08:01:04.171Z",
+      "gpt": "Ich mache Yoga, um mich zu entspannen – und beim herabschauenden Hund finde ich endlich die Fernbedienung, die ich seit drei Tagen suche.",
+      "qwen": "Ich hab bei der Joggingpause geschwitzt, bis der Regen kam. Mein Trainer nennt das jetzt „Gefühlskollision“.",
+      "archive": "Im Fitnessstudio steht „Geräte bitte abwischen“. Der Mann neben mir wischt sein Handy ab und geht."
     }
   ]
 }
