@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-09T04:43:08.308Z",
-      "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich: „Im Seminarraum, weil ich endlich lerne, Fragen zu beantworten.“",
-      "qwen": "Ich erzählte im Vorstellungsgespräch stolz von meiner Weiterbildung in Projektmanagement. „Dafür suchen wir keinen Ingenieur, sondern einen Praktikanten.“",
-      "archive": "Im Seminar über aktives Zuhören fragt die Dozentin nach einem Freiwilligen. Alle schauen demonstrativ interessiert auf ihre Unterlagen."
-    },
-    {
       "timestamp": "2026-12-09T18:30:00.841Z",
       "gpt": "Ich öffne die Wetter‑App, weil ich Regen vermeiden will, und sehe sofort: „Achtung, Sturmwarnung – bitte Fenster schließen.“ Ich schaue nach draußen – es regnet drinnen.",
       "qwen": "Mein Handy hat sich geweigert, das Passwort zu akzeptieren. Es meinte, ich hätte zu oft „richtig“ tippen mussen.",
@@ -300,6 +294,12 @@
       "gpt": "Beim Familienessen fragt die Mutter: „Wer hat die letzte Pizza genommen?“ Der kleine Bruder grinst: „Ich, weil ich im Kühlschrank ein Stück vom letzten Jahr gefunden habe.“",
       "qwen": "Ich fragte Oma, ob sie die Butter schon zerpflückt hat. „Nein, ich hab sie nur kurz geknuddelt“, winkte sie ab.",
       "archive": "Mein Partner fragt, ob ich den Müll rausgebracht habe. „Ja“, sage ich, „er steht jetzt vor der Wohnungstür und überlegt, wie es weitergeht.“"
+    },
+    {
+      "timestamp": "2026-12-25T01:30:16.792Z",
+      "gpt": "Im Zug zum Strand fragt die Frau: „Warum haben wir keinen WLAN?“. Der Schaffner lächelt: „Wir fahren nach Kabeljau.“",
+      "qwen": "Am Strand frage ich meinen Mann: „Was schenke ich dir?“ Er seufzt: „Nix. Hauptsache, du schweigst mal eine Stunde lang.“",
+      "archive": "Bei der Stadtführung läuft mein Freund begeistert voraus. Nach einer Weile bittet ihn der Stadtführer, uns doch bitte nicht zu verlieren."
     }
   ]
 }
