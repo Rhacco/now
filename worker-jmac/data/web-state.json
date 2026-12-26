@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-13T00:08:49.932Z",
-      "gpt": "Im Supermarkt fragt die Kundin nach glutenfreiem Brot, die Verkäuferin reicht ihr ein leeres Regal und sagt: „Hier haben wir das reinste „Nichts‑gluten“.",
-      "qwen": "Im Baumarkt fragt die Frau: „Haben Sie diese Farbe ungemischt?“\nDer Verkäufer mustert sie: „Sehr geehrte Kundin, ich bin der Leiter der Abteilung.“",
-      "archive": "Beim Schneider heißt es, die Hose sitze perfekt. Ich frage, ob das auch gilt, wenn ich mich bewege."
-    },
-    {
       "timestamp": "2026-12-13T13:25:44.891Z",
       "gpt": "Im Supermarkt fragt ich die Verkäuferin nach einer glutenfreien Alternative für Brot – sie reicht mir ein Buch über Ernährung.",
       "qwen": "Der Verkäufer fragte: „Brauchen Sie dazu noch eine Beratung?“ Ich sagte: „Nein, ich will nur Geld verlieren.“",
@@ -300,6 +294,12 @@
       "gpt": "Im Zug fragt der Tourist: „Entschuldigung, wo ist der nächste Strand?“ Der Schaffner lächelt: „Im nächsten Zug, wir fahren nach Hamburg.“",
       "qwen": "Wir wollten in den Urlaub fahren, um abzuschalten. Leider hat sich mein Handy beim Abflug selbst entschlüsselt.",
       "archive": "Im Hotel frage ich nach dem späten Check-out. „Zwölf Uhr“, sagt der Rezeptionist; mein Urlaubswecker findet das Wort „spät“ ziemlich gewagt."
+    },
+    {
+      "timestamp": "2026-12-26T13:48:41.436Z",
+      "gpt": "Ich sortiere beim Umzug die Kisten und finde ein altes Faxgerät – das ist das einzige Gerät, das ich nie aus Versehen mit einem Smartphone verwechseln kann.",
+      "qwen": "Ich habe beim Ausmisten eine Schachtel mit alten Krimskrims gefunden. Meine Frau wurde kurz starr: „Das war unser Hochzeitsgeschenk.“",
+      "archive": "Vor dem Umzug frage ich, wie viele Kartons wir brauchen. Mein Partner sagt: „Kommt darauf an, ob du deine Hobbys mitnehmen willst.“"
     }
   ]
 }
