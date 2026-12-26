@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-13T13:25:44.891Z",
-      "gpt": "Im Supermarkt fragt ich die Verkäuferin nach einer glutenfreien Alternative für Brot – sie reicht mir ein Buch über Ernährung.",
-      "qwen": "Der Verkäufer fragte: „Brauchen Sie dazu noch eine Beratung?“ Ich sagte: „Nein, ich will nur Geld verlieren.“",
-      "archive": "Beim Schuhkauf macht die Verkäuferin einen Schritt zurück und betrachtet mich. „Sie gehen noch ein bisschen unsicher“, sagt sie; ich trage zum ersten Mal Schuhe mit diesem Preis."
-    },
-    {
       "timestamp": "2026-12-14T04:31:13.272Z",
       "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich antworte: „Im nächsten Weiterbildungsseminar, das Sie gerade absagen.“",
       "qwen": "Der Personalchef fragt nach meinen Weiterbildungen. Ich sage: „Ich lerne gerade, nein zu sagen.“",
@@ -300,6 +294,12 @@
       "gpt": "Ich sortiere beim Umzug die Kisten und finde ein altes Faxgerät – das ist das einzige Gerät, das ich nie aus Versehen mit einem Smartphone verwechseln kann.",
       "qwen": "Ich habe beim Ausmisten eine Schachtel mit alten Krimskrims gefunden. Meine Frau wurde kurz starr: „Das war unser Hochzeitsgeschenk.“",
       "archive": "Vor dem Umzug frage ich, wie viele Kartons wir brauchen. Mein Partner sagt: „Kommt darauf an, ob du deine Hobbys mitnehmen willst.“"
+    },
+    {
+      "timestamp": "2026-12-26T18:29:13.643Z",
+      "gpt": "Im Zug zum Strand fragt ich die Sitznachbarin: „Ist das hier der Weg zum Meer?“ Sie lächelt und zeigt auf das Fenster – das Meer fährt mit.",
+      "qwen": "Am Strand im Badetuch gewickelt: „Entspannt?“ – „Nur wenn die Sonne hinter der Wolke bleibt.“",
+      "archive": "Beim Camping sagt mein Freund, wir wollten zurück zur Natur. Als Erstes packt er eine Mehrfachsteckdose aus."
     }
   ]
 }
