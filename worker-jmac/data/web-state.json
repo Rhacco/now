@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-11T16:03:34.029Z",
-      "gpt": "Im Fundbüro fragt die Angestellte: „Haben Sie das Formular ausgefüllt?“ Der Mann antwortet: „Nein, ich habe nur den verlorenen Kugelschreiber gefunden.“",
-      "qwen": "Ich gab am Fundbüro den Namen des Funds an. Die Dame fragte: „Und wie heißt der Hund?“",
-      "archive": "Im Fundbüro frage ich nach meinem Schlüsselbund. Als besonderes Merkmal nenne ich den Anhänger mit der Aufschrift „Nicht verlieren“."
-    },
-    {
       "timestamp": "2026-12-12T08:10:43.713Z",
       "gpt": "Ich rief den Kundendienst, weil mein Paket nie ankam – sie sagten, es sei schon im Urlaub, weil es zu lange bei mir auf der Couch lag.",
       "qwen": "Der Paketbote fragt: „Können Sie kurz unterschreiben?“ Ich sage: „Nein, ich bin gerade im Bad.“",
@@ -300,6 +294,12 @@
       "gpt": "Ich öffne die Wetter-App, um zu prüfen, ob ich Regenschirm brauche – die Meldung sagt: „Keine Verbindung zum Himmel, bitte später versuchen.“",
       "qwen": "Mein Handy sucht partout nicht nach dem Weg, weil es partout nicht das Netz findet.",
       "archive": "Meine Banking-App fragt, ob ich meine Ausgaben analysieren möchte. Ich tippe „Später“; wenigstens eine Entscheidung kostet mich nichts."
+    },
+    {
+      "timestamp": "2026-12-26T00:45:30.479Z",
+      "gpt": "Im Meeting fragt der Chef nach Fortschritt – ich zeige die leere PowerPoint und sage: „Hier ist mein Konzept, das nichts zu sagen hat.“",
+      "qwen": "In der Besprechung fragte der Chef: „Haben wir noch Kapazitäten?“ Ich nickte. „Dann legen wir los.“",
+      "archive": "Im Büro soll ich meine Aufgaben nach Dringlichkeit sortieren. Jetzt liegt ganz oben die Aufgabe, meine Aufgaben zu sortieren."
     }
   ]
 }
