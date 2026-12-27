@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-14T21:28:51.468Z",
-      "gpt": "Im Fundbüro fragt die Beamtin: „Haben Sie das Formular 7‑B für verlorene Schlüssel ausgefüllt?“ Ich antworte: „Nein, ich habe den Schlüssel schon gefunden.“",
-      "qwen": "„Ich habe das Formular für den Fund eines Schlüssels ausgefüllt.“\nDie Behörde erwiderte: „Wir müssen nun die Identität des Schlüssels prüfen.“",
-      "archive": "Auf dem Formular soll ich „Sonstiges“ ankreuzen und erklären. Ich schreibe: „Das müsste eigentlich Ihre Kategorie sein.“"
-    },
-    {
       "timestamp": "2026-12-15T15:37:58.893Z",
       "gpt": "Ich mache Yoga im Park, strecke mich tief und plötzlich ruft ein Hund: „Endlich, du hast den perfekten Platz zum Buddeln gefunden!“",
       "qwen": "Ich mache Yoga, um Stress abzubauen. Der Trainer sagt: „Dein Körper zittert nicht vor Anspannung, sondern vor Kälte.“",
@@ -300,6 +294,12 @@
       "gpt": "Ich bestelle im Café einen Cappuccino und frage nach extra Schaum. Der Barista lächelt: „Gern, aber wir servieren ihn nur im Espresso‑Becher.“",
       "qwen": "Ich bestellte im Café einen Kaffee. Der Kellner fragte: „Möchten Sie dazu ein Stück Kuchen?“ Ich sagte: „Nein, ich will nur meinen Kaffee trinken.“",
       "archive": "Im Restaurant frage ich, ob die Tagesempfehlung noch zu haben ist. Der Kellner sagt: „Leider nein, aber empfehlen kann ich sie trotzdem.“"
+    },
+    {
+      "timestamp": "2026-12-27T01:42:56.847Z",
+      "gpt": "Ich fülle beim Fundbüro das Formular aus, wo steht: „Gefundenes Eigentum bitte hier eintragen“ – ich schreibe meinen Namen, weil das Geld fehlt.",
+      "qwen": "Am Fundbüro fragt die Dame, ob ich den Schlüssel wirklich gefunden habe. Doch ich antworte nur: Ja, die Suchanfrage ist endlich abgeschlossen.",
+      "archive": "Auf dem Formular soll ich „Sonstiges“ ankreuzen und erklären. Ich schreibe: „Das müsste eigentlich Ihre Kategorie sein.“"
     }
   ]
 }
