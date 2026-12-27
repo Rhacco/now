@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-15T15:37:58.893Z",
-      "gpt": "Ich mache Yoga im Park, strecke mich tief und plötzlich ruft ein Hund: „Endlich, du hast den perfekten Platz zum Buddeln gefunden!“",
-      "qwen": "Ich mache Yoga, um Stress abzubauen. Der Trainer sagt: „Dein Körper zittert nicht vor Anspannung, sondern vor Kälte.“",
-      "archive": "Beim Wandern sagt die Gruppenleiterin: „Wir gehen gemütlich.“ Drei Minuten später sind alle damit beschäftigt, sie wiederzufinden."
-    },
-    {
       "timestamp": "2026-12-16T07:28:22.821Z",
       "gpt": "Mama ruft: „Wer hat die letzte Banane gegessen?“ – Der Hund bellt: „Ich dachte, das ist Familien‑Sharing.“",
       "qwen": "Ich fragte meinen Vater nach Rat. „Weise“ sagte er, „ist, wer aus den Fehlern anderer lernt.“",
@@ -300,6 +294,12 @@
       "gpt": "Ich fülle beim Fundbüro das Formular aus, wo steht: „Gefundenes Eigentum bitte hier eintragen“ – ich schreibe meinen Namen, weil das Geld fehlt.",
       "qwen": "Am Fundbüro fragt die Dame, ob ich den Schlüssel wirklich gefunden habe. Doch ich antworte nur: Ja, die Suchanfrage ist endlich abgeschlossen.",
       "archive": "Auf dem Formular soll ich „Sonstiges“ ankreuzen und erklären. Ich schreibe: „Das müsste eigentlich Ihre Kategorie sein.“"
+    },
+    {
+      "timestamp": "2026-12-27T07:49:15.337Z",
+      "gpt": "Ich sitze in der Bibliothek, blättere das neue Buch über Filmgeschichte, als ein Besucher flüstert: „Im Museum gibt’s Popcorn.“  \nIch dachte, er meint das Museum für Kunst, nicht das Popcorn‑Museum.",
+      "qwen": "Ich fragte im Museum: „Gibt es auch Filme?“ Die Wärterin wies auf die Wand: „Da, die Wandgemälde.“",
+      "archive": "Im Kino klingelt hinter mir ein Handy. Sein Besitzer zischt „Ruhe“ hinein, und plötzlich gilt die Beschwerde im ganzen Saal ihm."
     }
   ]
 }
