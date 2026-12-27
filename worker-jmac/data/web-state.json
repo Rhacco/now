@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-17T00:20:07.444Z",
-      "gpt": "Ich rufe den Kundendienst, weil das Paket leer ankam – der Zusteller meinte, er habe „nur Luftpost“ geschickt.",
-      "qwen": "Der Kurier riss den Karton auf und rief: „Hier fehlt doch die Ware!“\nIch zeigte auf die leere Schachtel: „Doch, die ist drin.“",
-      "archive": "Der Monteur wollte ein Foto vom beschädigten Tisch. Auf dem Bild liegt die Aufbauanleitung daneben, damit man sieht, wer angefangen hat."
-    },
-    {
       "timestamp": "2026-12-17T06:13:22.777Z",
       "gpt": "Ich stand in der Bibliothek, hörte Popcorn knistern. Im Kino war das Museum aus.",
       "qwen": "Im Museum fragte ich nach dem Ausgang, doch der Wächter wandte sich ab. „Hier ist alles nur zum Ansehen“, flüsterte er.",
@@ -300,6 +294,12 @@
       "gpt": "Ich habe die neue App installiert, die mir sagt, wann ich mein Handy aufladen soll – jetzt liegt es den ganzen Tag im Stecker.",
       "qwen": "Mein Handy war so voll, ich musste Apps löschen. Kurzerhand habe ich den Strom gezogen.",
       "archive": "Mein Staubsaugerroboter meldet „Stecke fest“. Ich finde ihn unter dem Sofa, wo er seit gestern so tut, als wäre er ein Möbelstück."
+    },
+    {
+      "timestamp": "2026-12-27T23:04:30.480Z",
+      "gpt": "Im Café bestellt er einen Espresso, doch die Kellnerin bringt ihm nur Wasser. „Ich dachte, Sie wollen ja nur wach werden.“",
+      "qwen": "Ich bestellte im Café ein Kaffee.\nDer Barista fragte: „Auf Koffein oder auf Gewalt?“",
+      "archive": "Im Café bestelle ich den kleinsten Kaffee. Der Barista stellt drei Becher hin und zeigt auf den mittleren."
     }
   ]
 }
