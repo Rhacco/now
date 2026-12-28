@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-17T18:30:24.605Z",
-      "gpt": "Im Supermarkt fragt die Kassiererin: „Möchten Sie eine Tüte?“ Am Wochenmarkt legt der Kunde die Gurke zurück – er kauft nur im Angebot.",
-      "qwen": "Auf dem Wochenmarkt kostet die Tomate zwei Euro, im Supermarkt nur einen.",
-      "archive": "Am Obststand frage ich, ob die Erdbeeren süß sind. Die Verkäuferin probiert eine und sagt: „Die hier nicht.“"
-    },
-    {
       "timestamp": "2026-12-17T22:25:28.592Z",
       "gpt": "Im Zug verpasst er den Anschluss, im Bus sitzt er neben dem Fahrer, im Taxi wird er überholt – im Auto findet er endlich einen Parkplatz.",
       "qwen": "Ich sage dem Taxifahrer, ich will zur U-Bahn-Station. Er fährt drei Kilometer weiter und stoppt vor einem Bahnhof.",
@@ -300,6 +294,12 @@
       "gpt": "Im Meeting fragt der Chef nach Fortschritt – ich zeige die PowerPoint, die nur einen Kreis mit „Loading…“ enthält. Er nickt: „Endlich ein Projekt, das wirklich im Aufbau ist.“",
       "qwen": "Ich fragte im Meeting nach dem Status. „Alles gut“, sagte der Chef, während er den Laptop zuwarf.",
       "archive": "Für das Teamfoto sollten alle natürlich wirken. Niemand wusste, wie man das macht, solange der Chef zusieht."
+    },
+    {
+      "timestamp": "2026-12-28T21:03:08.414Z",
+      "gpt": "Ich öffne die Wetter‑App, sie sagt Regen, also ziehe ich einen Regenschirm an – und merke, dass ich gerade im Keller stehe.",
+      "qwen": "Ich fragte meine Smartwatch, wie das Wetter wird. Sie antwortete: „Es ist 15 Grad und du bist zu langsam gelaufen.“",
+      "archive": "Der Sprachassistent versteht meine Frage nicht. Mein Partner ruft die Antwort aus der Küche; der läuft sogar ohne WLAN."
     }
   ]
 }
