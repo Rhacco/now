@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-17T06:13:22.777Z",
-      "gpt": "Ich stand in der Bibliothek, hörte Popcorn knistern. Im Kino war das Museum aus.",
-      "qwen": "Im Museum fragte ich nach dem Ausgang, doch der Wächter wandte sich ab. „Hier ist alles nur zum Ansehen“, flüsterte er.",
-      "archive": "Im Museum deute ich eine leere Vitrine als Kritik am Konsum. Der Aufseher sagt: „Wir bauen gerade um.“"
-    },
-    {
       "timestamp": "2026-12-17T13:17:17.566Z",
       "gpt": "Ich füllte das Fundbüro-Formular aus, doch das gefundene Portemonnaie war leer – das war die fehlende Unterschrift.",
       "qwen": "Ich füllte das Fundbüro-Formular aus. Die Beamte fragte: „Und was haben Sie verloren?“",
@@ -300,6 +294,12 @@
       "gpt": "Im Café bestellt er einen Espresso, doch die Kellnerin bringt ihm nur Wasser. „Ich dachte, Sie wollen ja nur wach werden.“",
       "qwen": "Ich bestellte im Café ein Kaffee.\nDer Barista fragte: „Auf Koffein oder auf Gewalt?“",
       "archive": "Im Café bestelle ich den kleinsten Kaffee. Der Barista stellt drei Becher hin und zeigt auf den mittleren."
+    },
+    {
+      "timestamp": "2026-12-28T02:47:35.756Z",
+      "gpt": "Im Zug drückte ich den Notrufknopf, weil ich die nächste Haltestelle verpasste – die Stimme sagte: „Bitte steigen Sie bitte aus.“",
+      "qwen": "Ich bin mit Bahn, Bus, Taxi und Auto unterwegs, bis ich merke: Mein Auto steht seit Tagen vor der Tür.",
+      "archive": "Beim Tanken fragt mich der Mann an der Kasse, ob ich noch etwas brauche. Ich schaue auf den Preis und sage: „Einen Moment für mich.“"
     }
   ]
 }
