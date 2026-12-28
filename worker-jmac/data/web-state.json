@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-17T13:17:17.566Z",
-      "gpt": "Ich füllte das Fundbüro-Formular aus, doch das gefundene Portemonnaie war leer – das war die fehlende Unterschrift.",
-      "qwen": "Ich füllte das Fundbüro-Formular aus. Die Beamte fragte: „Und was haben Sie verloren?“",
-      "archive": "Im Fundbüro wurde mein verlorener Kalender gefunden. Den Abholtermin sollte ich mir notieren, aber genau dafür brauche ich ihn."
-    },
-    {
       "timestamp": "2026-12-17T18:30:24.605Z",
       "gpt": "Im Supermarkt fragt die Kassiererin: „Möchten Sie eine Tüte?“ Am Wochenmarkt legt der Kunde die Gurke zurück – er kauft nur im Angebot.",
       "qwen": "Auf dem Wochenmarkt kostet die Tomate zwei Euro, im Supermarkt nur einen.",
@@ -300,6 +294,12 @@
       "gpt": "Im Zug drückte ich den Notrufknopf, weil ich die nächste Haltestelle verpasste – die Stimme sagte: „Bitte steigen Sie bitte aus.“",
       "qwen": "Ich bin mit Bahn, Bus, Taxi und Auto unterwegs, bis ich merke: Mein Auto steht seit Tagen vor der Tür.",
       "archive": "Beim Tanken fragt mich der Mann an der Kasse, ob ich noch etwas brauche. Ich schaue auf den Preis und sage: „Einen Moment für mich.“"
+    },
+    {
+      "timestamp": "2026-12-28T10:28:06.606Z",
+      "gpt": "Im Meeting fragt der Chef nach Fortschritt – ich zeige die PowerPoint, die nur einen Kreis mit „Loading…“ enthält. Er nickt: „Endlich ein Projekt, das wirklich im Aufbau ist.“",
+      "qwen": "Ich fragte im Meeting nach dem Status. „Alles gut“, sagte der Chef, während er den Laptop zuwarf.",
+      "archive": "Für das Teamfoto sollten alle natürlich wirken. Niemand wusste, wie man das macht, solange der Chef zusieht."
     }
   ]
 }
