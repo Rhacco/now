@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-17T22:25:28.592Z",
-      "gpt": "Im Zug verpasst er den Anschluss, im Bus sitzt er neben dem Fahrer, im Taxi wird er überholt – im Auto findet er endlich einen Parkplatz.",
-      "qwen": "Ich sage dem Taxifahrer, ich will zur U-Bahn-Station. Er fährt drei Kilometer weiter und stoppt vor einem Bahnhof.",
-      "archive": "An der Haltestelle sagt die Anzeige „Bus in zwei Minuten“. Nach zehn Minuten denke ich, das ist wohl die Zeit, die der Bus selbst noch hat."
-    },
-    {
       "timestamp": "2026-12-18T01:38:30.870Z",
       "gpt": "Im Wartezimmer fragt die Ärztin: „Wie fühlen Sie sich?“ Der Patient antwortet: „Wie die Tabletten, die ich gleich in der Apotheke abhole – noch nicht wirksam.“",
       "qwen": "Im Wartezimmer flüstert die Frau: „Mein Arzt hat mir drei Tage Ruhe prescribed.“ Sie schaut genervt auf die Uhr: „Und ich bin seit zwei Stunden hier.“",
@@ -300,6 +294,12 @@
       "gpt": "Ich öffne die Wetter‑App, sie sagt Regen, also ziehe ich einen Regenschirm an – und merke, dass ich gerade im Keller stehe.",
       "qwen": "Ich fragte meine Smartwatch, wie das Wetter wird. Sie antwortete: „Es ist 15 Grad und du bist zu langsam gelaufen.“",
       "archive": "Der Sprachassistent versteht meine Frage nicht. Mein Partner ruft die Antwort aus der Küche; der läuft sogar ohne WLAN."
+    },
+    {
+      "timestamp": "2026-12-29T03:37:15.294Z",
+      "gpt": "Ich warte im Wartezimmer, die Ärztin ruft: „Bitte kommen Sie sofort in die Apotheke – Ihr Rezept liegt dort, wo Sie Ihr Handy vergessen haben.“",
+      "qwen": "Der Arzt sagt: „Sie müssen jeden Tag zwei Tabletten nehmen.“\nIch frage: „Morgens oder abends?“",
+      "archive": "Beim Hörtest soll ich mich melden, sobald ich etwas höre. Draußen hupt ein Auto, und die Ärztin notiert ganz zufrieden mit."
     }
   ]
 }
