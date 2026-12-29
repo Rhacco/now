@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-18T01:38:30.870Z",
-      "gpt": "Im Wartezimmer fragt die Ärztin: „Wie fühlen Sie sich?“ Der Patient antwortet: „Wie die Tabletten, die ich gleich in der Apotheke abhole – noch nicht wirksam.“",
-      "qwen": "Im Wartezimmer flüstert die Frau: „Mein Arzt hat mir drei Tage Ruhe prescribed.“ Sie schaut genervt auf die Uhr: „Und ich bin seit zwei Stunden hier.“",
-      "archive": "An der Anmeldung fragt man, ob ich meinen Fragebogen vollständig ausgefüllt habe. Ich sage: „Ja, bis auf die Frage, warum ich so nervös bin.“"
-    },
-    {
       "timestamp": "2026-12-18T07:12:53.099Z",
       "gpt": "Im Café bestellt er einen „flüssigen Kuchen“ und bekommt einen Cappuccino, der plötzlich nach Schokoladenkuchen duftet – er hat das Dessert aus Versehen getrunken.",
       "qwen": "Ich fragte im Café: „Gibt’s das auch ohne Kaffee?“ Der Barista starrte mich an: „Dann sind’s nur Kekse.",
@@ -300,6 +294,12 @@
       "gpt": "Ich warte im Wartezimmer, die Ärztin ruft: „Bitte kommen Sie sofort in die Apotheke – Ihr Rezept liegt dort, wo Sie Ihr Handy vergessen haben.“",
       "qwen": "Der Arzt sagt: „Sie müssen jeden Tag zwei Tabletten nehmen.“\nIch frage: „Morgens oder abends?“",
       "archive": "Beim Hörtest soll ich mich melden, sobald ich etwas höre. Draußen hupt ein Auto, und die Ärztin notiert ganz zufrieden mit."
+    },
+    {
+      "timestamp": "2026-12-29T11:39:20.942Z",
+      "gpt": "Im Zug fragt die Durchsage: „Bitte anschnallen.“ Ich schaue nach unten, sehe nur meine Schuhe – ich sitze im Bus.",
+      "qwen": "Ich stieg aus dem Taxi, das mir der Busfahrer vor die Nase fuhr.",
+      "archive": "Im Bus fragt der Fahrer, ob noch jemand aussteigen will. Alle schweigen, und an der nächsten Haltestelle beschweren sich drei Leute."
     }
   ]
 }
