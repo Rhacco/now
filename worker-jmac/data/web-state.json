@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-18T07:12:53.099Z",
-      "gpt": "Im Café bestellt er einen „flüssigen Kuchen“ und bekommt einen Cappuccino, der plötzlich nach Schokoladenkuchen duftet – er hat das Dessert aus Versehen getrunken.",
-      "qwen": "Ich fragte im Café: „Gibt’s das auch ohne Kaffee?“ Der Barista starrte mich an: „Dann sind’s nur Kekse.",
-      "archive": "Im Café frage ich nach Kuchen ohne Sahne. Die Bedienung bringt ihn mit Sahne daneben, damit ich selbst entscheiden kann."
-    },
-    {
       "timestamp": "2026-12-18T13:57:04.168Z",
       "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ Ich antworte: „Im Lebenslauf, den Sie gerade lesen.“",
       "qwen": "Ich erzählte im Vorstellungsgespräch stolz von meinem neu absolvierten Phd. Der Chef nickte nur und fragte, ob ich auch den Führerschein schon hätte.",
@@ -300,6 +294,12 @@
       "gpt": "Im Zug fragt die Durchsage: „Bitte anschnallen.“ Ich schaue nach unten, sehe nur meine Schuhe – ich sitze im Bus.",
       "qwen": "Ich stieg aus dem Taxi, das mir der Busfahrer vor die Nase fuhr.",
       "archive": "Im Bus fragt der Fahrer, ob noch jemand aussteigen will. Alle schweigen, und an der nächsten Haltestelle beschweren sich drei Leute."
+    },
+    {
+      "timestamp": "2026-12-29T19:09:32.234Z",
+      "gpt": "Ich war im Supermarkt, suchte nach frischem Obst, und die Kassiererin sagte: „Auf dem Wochenmarkt gibt's das gleiche, aber ohne Sonderangebote.“",
+      "qwen": "Im Supermarkt frag ich nach dem Preis. Der Bauer blickt mich an: „Den gibt’s, wenn du ihn mir gibst.“",
+      "archive": "Am Obststand frage ich, ob die Erdbeeren süß sind. Die Verkäuferin probiert eine und sagt: „Die hier nicht.“"
     }
   ]
 }
