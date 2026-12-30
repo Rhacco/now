@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-18T13:57:04.168Z",
-      "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ Ich antworte: „Im Lebenslauf, den Sie gerade lesen.“",
-      "qwen": "Ich erzählte im Vorstellungsgespräch stolz von meinem neu absolvierten Phd. Der Chef nickte nur und fragte, ob ich auch den Führerschein schon hätte.",
-      "archive": "Im Vorstellungsgespräch fragt man, warum ich den Arbeitsplatz wechseln möchte. Ich sage: „Wegen der Entwicklungsmöglichkeiten“, und hoffe, es fragt niemand, wessen."
-    },
-    {
       "timestamp": "2026-12-18T18:42:26.938Z",
       "gpt": "Ich warte im Wartezimmer, die Ärztin ruft mich: „Bitte nehmen Sie gleich die Tabletten im Flur.“ – Der Apotheker lächelte: „Ich bin heute im Dienst.“",
       "qwen": "Ich frage den Arzt, ob ich mein Medikament in der Apotheke abholen kann. Er nickt und sagt: „Ja, aber die hat heute geschlossen.“",
@@ -300,6 +294,12 @@
       "gpt": "Ich war im Supermarkt, suchte nach frischem Obst, und die Kassiererin sagte: „Auf dem Wochenmarkt gibt's das gleiche, aber ohne Sonderangebote.“",
       "qwen": "Im Supermarkt frag ich nach dem Preis. Der Bauer blickt mich an: „Den gibt’s, wenn du ihn mir gibst.“",
       "archive": "Am Obststand frage ich, ob die Erdbeeren süß sind. Die Verkäuferin probiert eine und sagt: „Die hier nicht.“"
+    },
+    {
+      "timestamp": "2026-12-30T00:36:44.338Z",
+      "gpt": "Im Fitnessstudio fragt der Trainer: „Wie fühlen Sie sich nach dem Yoga?“ – „Wie ein Handy mit 0% Akku, das gerade aufgeladen wird.“",
+      "qwen": "Ich fahre die Beine beim Yoga zurück in den Lotussitz, doch der Schmerz ist so heftig, dass ich förmlich knalle.",
+      "archive": "Im Atemkurs heißt es, wir sollen ganz entspannt bleiben. Dann holt die Lehrerin eine Stoppuhr heraus."
     }
   ]
 }
