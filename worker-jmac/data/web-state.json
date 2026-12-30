@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-18T22:27:56.166Z",
-      "gpt": "Im Meeting fragt der Chef: „Wie steht’s mit den Deadlines?“ Die Kollegin antwortet: „Keine Sorge, ich habe die Termine schon ins Wochenende verschoben.“",
-      "qwen": "Der Chef fragt: „Haben Sie die Sitzung abgelehnt?“\nIch sage: „Nein, ich habe nur auf ‚Abwesenheit‘ geschaltet.“",
-      "archive": "In der Besprechung fragt jemand, ob es noch Fragen gibt. Alle schweigen, bis der Chef sagt: „Dann verteile ich jetzt die Aufgaben.“"
-    },
-    {
       "timestamp": "2026-12-19T01:34:02.067Z",
       "gpt": "Ich mache Yoga, um mich zu entspannen, doch beim herabschauenden Hund hat mein Hund mich angeknabbert – er dachte, ich wär‘ ein Leckerbissen.",
       "qwen": "Im Yoga-Kurs sagt die Trainerin: „Atme tief ein.“ Ich: „So weiter, ich bin schon nah am Ertrinken.“",
@@ -300,6 +294,12 @@
       "gpt": "Mama ruft: „Wer hat das letzte Stück Kuchen genommen?“ Der Hund bellt: „Ich nicht, ich habe nur das Tischtuch gekaut.“",
       "qwen": "Meine Frau fragt: „Wie findst du die neue Schwiegermutter?“\nIch zucke die Schultern: „Schwer zu sagen, ich kenn sie ja noch nicht.“",
       "archive": "Meine Tante sagt, das Geschenk sei nur eine Kleinigkeit. Dann bittet sie mich, zwei Leute zum Tragen zu holen."
+    },
+    {
+      "timestamp": "2026-12-30T15:17:51.888Z",
+      "gpt": "Mama ruft: „Wer hat den letzten Keks genommen?“ Papa antwortet: „Ich nicht, das war dein Handy‑Bildschirm, das gerade geknackt hat.“",
+      "qwen": "Meine Frau hat mich nach Hause geschickt.\nIch habe mich sofort im Bett versteckt.",
+      "archive": "Mein Vater ruft an, weil er eine Sprachnachricht verschicken will. Danach bedankt er sich mit einer zwölfminütigen Sprachnachricht."
     }
   ]
 }
