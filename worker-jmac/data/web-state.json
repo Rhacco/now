@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-19T17:29:41.415Z",
-      "gpt": "Im Wartezimmer fragt die Ärztin: „Wie lange haben Sie schon Schmerzen?“ Der Patient schaut auf die Rezeptur im Apothekenregal und meint: „Seit gestern.“",
-      "qwen": "Der Arzt sagt: „Sie müssen täglich eine Tablette nehmen.“\nIch frage: „Und was passiert, wenn ich die vergesse?“\nEr antwortet: „Dann schwimmt Ihr Auto auf der Donau.\"",
-      "archive": "Die Sprechstundenhilfe fragt, ob ich einen Termin habe. Ich sage ja, und sie antwortet: „Schön, dann sind wir uns schon mal einig.“"
-    },
-    {
       "timestamp": "2026-12-19T20:28:14.861Z",
       "gpt": "Beim Yoga-Workshop fragt die Lehrerin: „Wer kann die Katze strecken?“ – Der Hund bellt und macht den herabschauenden Hund.",
       "qwen": "Ich will ab morgen nur noch Yoga machen. Dafür habe ich heute schon den ganzen Tag auf dem Sofa liegend den Fernseher angestarrt.",
@@ -300,6 +294,12 @@
       "gpt": "Ich öffne die Wetter-App, sehe Sonne und denke, ich nehme das Fahrrad – mein Handy vibriert: „Du hast gerade ein Taxi gebucht.“",
       "qwen": "Mein Handy zeigt 20 % Akku an.\nDann fällt der Strom aus.",
       "archive": "Mein Handy schlägt vor, die Bildschirmzeit zu reduzieren. Dafür muss ich mich durch sechs Einstellungsmenüs arbeiten."
+    },
+    {
+      "timestamp": "2026-12-31T16:52:38.301Z",
+      "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich antworte: „Im Seminarraum, weil ich jetzt schon für die nächste Beförderung lerne.“",
+      "qwen": "Ich sagte im Vorstellungsgespräch, ich könnte alles. Die Personalchefin lachte und fragte, ob ich auch Kaffee kochen kann.",
+      "archive": "Im Vorstellungsgespräch fragt man, ob ich gut mit Kritik umgehen kann. „Grundsätzlich ja“, sage ich, „solange wir vorher über die Formulierung sprechen.“"
     }
   ]
 }
