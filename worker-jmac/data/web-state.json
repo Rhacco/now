@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-19T12:57:01.682Z",
-      "gpt": "Im Wartezimmer fragt die Krankenschwester: „Wie fühlen Sie sich?“ – „Wie ein Rezept, das nie ausgegeben wird.“",
-      "qwen": "„Ich habe Diabetes“, sage ich. Der Arzt starrt mich an: „Dann nehmen Sie doch keine Tabletten mehr, die haben Sie ja schon.“",
-      "archive": "Beim Augenarzt soll ich die Buchstaben an der Wand vorlesen. Ich sage: „Die auf dem Schild mit dem Notausgang?“"
-    },
-    {
       "timestamp": "2026-12-19T17:29:41.415Z",
       "gpt": "Im Wartezimmer fragt die Ärztin: „Wie lange haben Sie schon Schmerzen?“ Der Patient schaut auf die Rezeptur im Apothekenregal und meint: „Seit gestern.“",
       "qwen": "Der Arzt sagt: „Sie müssen täglich eine Tablette nehmen.“\nIch frage: „Und was passiert, wenn ich die vergesse?“\nEr antwortet: „Dann schwimmt Ihr Auto auf der Donau.\"",
@@ -300,6 +294,12 @@
       "gpt": "Ich rufe den Kundendienst, weil mein Paket nie ankommt – der Lieferant sagt, es sei im „Warte‑auf‑mich‑Modus“ und habe ich vergessen, ihn zu bestellen.",
       "qwen": "Der Kurier lacht: „Könnte ich kurz den richtigen Namen nennen?“ Ich antworte: „Hau ab, es ist ein Geschenk.“",
       "archive": "Der Monteur wollte ein Foto vom beschädigten Tisch. Auf dem Bild liegt die Aufbauanleitung daneben, damit man sieht, wer angefangen hat."
+    },
+    {
+      "timestamp": "2026-12-31T08:51:18.973Z",
+      "gpt": "Ich öffne die Wetter-App, sehe Sonne und denke, ich nehme das Fahrrad – mein Handy vibriert: „Du hast gerade ein Taxi gebucht.“",
+      "qwen": "Mein Handy zeigt 20 % Akku an.\nDann fällt der Strom aus.",
+      "archive": "Mein Handy schlägt vor, die Bildschirmzeit zu reduzieren. Dafür muss ich mich durch sechs Einstellungsmenüs arbeiten."
     }
   ]
 }
