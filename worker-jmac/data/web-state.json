@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-19T20:28:14.861Z",
-      "gpt": "Beim Yoga-Workshop fragt die Lehrerin: „Wer kann die Katze strecken?“ – Der Hund bellt und macht den herabschauenden Hund.",
-      "qwen": "Ich will ab morgen nur noch Yoga machen. Dafür habe ich heute schon den ganzen Tag auf dem Sofa liegend den Fernseher angestarrt.",
-      "archive": "Im Tanzkurs sagt die Lehrerin: „Nur einer führt.“ Mein Partner schaut mich an, und wir melden uns beide freiwillig."
-    },
-    {
       "timestamp": "2026-12-19T23:22:29.279Z",
       "gpt": "Beim Familienessen fragt die Mutter: „Warum hast du den Müll nicht rausgebracht?“ Der Sohn lächelt: „Ich dachte, du hast den Kuchen schon weggeschmissen.“",
       "qwen": "Ich fragte die Kinder, wer das Fenster zerbrochen hat. Die Stille sagte mehr als jedes Wort.",
@@ -300,6 +294,12 @@
       "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich antworte: „Im Seminarraum, weil ich jetzt schon für die nächste Beförderung lerne.“",
       "qwen": "Ich sagte im Vorstellungsgespräch, ich könnte alles. Die Personalchefin lachte und fragte, ob ich auch Kaffee kochen kann.",
       "archive": "Im Vorstellungsgespräch fragt man, ob ich gut mit Kritik umgehen kann. „Grundsätzlich ja“, sage ich, „solange wir vorher über die Formulierung sprechen.“"
+    },
+    {
+      "timestamp": "2026-12-31T22:26:33.883Z",
+      "gpt": "Ich wollte im Supermarkt die App für die Schnäppchenliste öffnen, aber das Kassensystem fragte nach meinem Passwort – ich habe das nur für mein Handy.",
+      "qwen": "Mein Handy meldet 100 % Akku.\nDann fiel der Strom aus, weil ich die Sicherung gezogen hatte.",
+      "archive": "Mein Handy zeigt die Bildschirmzeit von gestern an. Ich halte die Zahl für falsch und überprüfe sie zwanzig Minuten lang."
     }
   ]
 }
