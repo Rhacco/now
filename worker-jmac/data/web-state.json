@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-19T23:22:29.279Z",
-      "gpt": "Beim Familienessen fragt die Mutter: „Warum hast du den Müll nicht rausgebracht?“ Der Sohn lächelt: „Ich dachte, du hast den Kuchen schon weggeschmissen.“",
-      "qwen": "Ich fragte die Kinder, wer das Fenster zerbrochen hat. Die Stille sagte mehr als jedes Wort.",
-      "archive": "Zu Hause teilen wir uns die Hausarbeit gerecht. Ich mache die Liste, mein Partner erklärt, warum sie ungerecht ist."
-    },
-    {
       "timestamp": "2026-12-20T02:04:13.767Z",
       "gpt": "Im Fundbüro fragt die Angestellte: „Haben Sie das Formular 42‑B ausgefüllt?“ Ich antworte: „Nein, ich habe nur meine Schlüssel verloren.“",
       "qwen": "Das Formular für den Fund eines Schirmes hat 40 Seiten. Ich habe den Schirm dort gelassen, weil das Ausfüllen länger dauert als der Verlust.",
@@ -300,6 +294,12 @@
       "gpt": "Ich wollte im Supermarkt die App für die Schnäppchenliste öffnen, aber das Kassensystem fragte nach meinem Passwort – ich habe das nur für mein Handy.",
       "qwen": "Mein Handy meldet 100 % Akku.\nDann fiel der Strom aus, weil ich die Sicherung gezogen hatte.",
       "archive": "Mein Handy zeigt die Bildschirmzeit von gestern an. Ich halte die Zahl für falsch und überprüfe sie zwanzig Minuten lang."
+    },
+    {
+      "timestamp": "2027-01-01T03:02:53.968Z",
+      "gpt": "Ich frage den Verkäufer nach einer passenden Jacke, er reicht mir eine Tüte. „Die ist doch gratis, wenn Sie sie nicht tragen.“",
+      "qwen": "Ich bat den Berater um Rat. Er verkaufte mir teuer den Mut.",
+      "archive": "Die Schuhverkäuferin sagt, das Leder werde noch weiter. Ich frage, ob es noch heute damit anfangen könnte."
     }
   ]
 }
