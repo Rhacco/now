@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-20T07:57:44.977Z",
-      "gpt": "Ich packte das alte Sofa in Kartons, weil ich Platz sparen wollte – dann fiel mir ein, dass ich doch keinen Aufzug habe.",
-      "qwen": "Wir stellten die letzte Kiste ab, als das Umzugsunternehmen den leeren Schrank als Foyote reklamierte.",
-      "archive": "Beim Aufräumen finde ich lauter Sachen wieder, die ich lange gesucht habe. Das Problem ist, dass ich nicht mehr weiß, wozu."
-    },
-    {
       "timestamp": "2026-12-20T14:17:05.887Z",
       "gpt": "Im Zug fragt die Durchsage nach dem nächsten Halt – ich antworte: „Ich fahr gerade zum Flughafen, aber mein Sitzplatz ist im Bus.“",
       "qwen": "Ich fragte die Taxifahrerin, ob sie mich zur U-Bahn bringt. Sie lachte: „Nein, sonst fahre ich ja nie mehr.“",
@@ -300,6 +294,12 @@
       "gpt": "Mutter fragt: „Warum hast du das ganze Eis im Bad geschmolzen?“ Sohn: „Ich wollte endlich mal ein Bad mit kalten Füßen nehmen.“",
       "qwen": "Meine Frau fragt mich, ob ich die Kinder anziehen soll. Ich sage Nein, denn sie stecken schon drin.",
       "archive": "Beim Frühstück frage ich, wer die letzte Marmelade aufgebraucht hat. Alle wissen erstaunlich viel darüber, wer es nicht war."
+    },
+    {
+      "timestamp": "2027-01-01T18:44:13.542Z",
+      "gpt": "Der neue Nachbar klopft, sagt: „Ich habe einen Hund, der nie bellt.“ – Und plötzlich hört man das Heulen des Staubsaugers im Flur.",
+      "qwen": "Die Nachbarin klopft an: „Hören Sie, Ihr Mops bellt die Nacht durch!“\nIch rufe zurück: „Tut mir leid, aber den Hund habe ich gestern abgegeben.“",
+      "archive": "Bei unserem Hausfest sollte jeder etwas mitbringen. Der Nachbar aus dem Erdgeschoss brachte eine Liste der Leute, die nichts mitgebracht hatten."
     }
   ]
 }
