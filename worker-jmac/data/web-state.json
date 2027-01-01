@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-20T02:04:13.767Z",
-      "gpt": "Im Fundbüro fragt die Angestellte: „Haben Sie das Formular 42‑B ausgefüllt?“ Ich antworte: „Nein, ich habe nur meine Schlüssel verloren.“",
-      "qwen": "Das Formular für den Fund eines Schirmes hat 40 Seiten. Ich habe den Schirm dort gelassen, weil das Ausfüllen länger dauert als der Verlust.",
-      "archive": "Bei der Ummeldung fragt die Mitarbeiterin, seit wann ich dort wohne. „Seit gestern“, sage ich, und sie wirkt enttäuscht: „Dann sind Sie ja früh.“"
-    },
-    {
       "timestamp": "2026-12-20T07:57:44.977Z",
       "gpt": "Ich packte das alte Sofa in Kartons, weil ich Platz sparen wollte – dann fiel mir ein, dass ich doch keinen Aufzug habe.",
       "qwen": "Wir stellten die letzte Kiste ab, als das Umzugsunternehmen den leeren Schrank als Foyote reklamierte.",
@@ -300,6 +294,12 @@
       "gpt": "Ich frage den Verkäufer nach einer passenden Jacke, er reicht mir eine Tüte. „Die ist doch gratis, wenn Sie sie nicht tragen.“",
       "qwen": "Ich bat den Berater um Rat. Er verkaufte mir teuer den Mut.",
       "archive": "Die Schuhverkäuferin sagt, das Leder werde noch weiter. Ich frage, ob es noch heute damit anfangen könnte."
+    },
+    {
+      "timestamp": "2027-01-01T10:55:06.390Z",
+      "gpt": "Mutter fragt: „Warum hast du das ganze Eis im Bad geschmolzen?“ Sohn: „Ich wollte endlich mal ein Bad mit kalten Füßen nehmen.“",
+      "qwen": "Meine Frau fragt mich, ob ich die Kinder anziehen soll. Ich sage Nein, denn sie stecken schon drin.",
+      "archive": "Beim Frühstück frage ich, wer die letzte Marmelade aufgebraucht hat. Alle wissen erstaunlich viel darüber, wer es nicht war."
     }
   ]
 }
