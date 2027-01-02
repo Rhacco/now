@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-20T14:17:05.887Z",
-      "gpt": "Im Zug fragt die Durchsage nach dem nächsten Halt – ich antworte: „Ich fahr gerade zum Flughafen, aber mein Sitzplatz ist im Bus.“",
-      "qwen": "Ich fragte die Taxifahrerin, ob sie mich zur U-Bahn bringt. Sie lachte: „Nein, sonst fahre ich ja nie mehr.“",
-      "archive": "Der Fahrlehrer sagt: „Jetzt bitte ganz entspannt einparken.“ Hinter mir bildet sich eine Schlange, die offenbar dieselbe Übung macht."
-    },
-    {
       "timestamp": "2026-12-20T18:37:05.811Z",
       "gpt": "Ich frage den Kassierer, ob das Brot noch frisch ist, und er meint: „Klar, ich habe es gerade erst aus dem Ofen des Kundenservice gerettet.“",
       "qwen": "„Haben Sie Regenschirmversicherung?“ „Nee, ist nur der Regenschirm, die Versicherung gibt’s bei der Versicherung.“",
@@ -300,6 +294,12 @@
       "gpt": "Der neue Nachbar klopft, sagt: „Ich habe einen Hund, der nie bellt.“ – Und plötzlich hört man das Heulen des Staubsaugers im Flur.",
       "qwen": "Die Nachbarin klopft an: „Hören Sie, Ihr Mops bellt die Nacht durch!“\nIch rufe zurück: „Tut mir leid, aber den Hund habe ich gestern abgegeben.“",
       "archive": "Bei unserem Hausfest sollte jeder etwas mitbringen. Der Nachbar aus dem Erdgeschoss brachte eine Liste der Leute, die nichts mitgebracht hatten."
+    },
+    {
+      "timestamp": "2027-01-02T00:16:01.548Z",
+      "gpt": "Der Paketbote klingelt, ich öffne die Tür – er fragt, ob ich das Paket schon bestellt habe. Ich antworte: „Nein, ich habe nur den Klingelton bestellt.“",
+      "qwen": "Der Bot fragte: „Wo ist der Empfänger?“ Ich sah aufs Dach: „Da oben, auf der Leiter!“",
+      "archive": "Der Paketdienst bietet mir eine Abstellgenehmigung an. Nett, dass ich nachträglich noch zustimmen darf."
     }
   ]
 }
