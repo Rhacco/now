@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-20T21:54:53.624Z",
-      "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich: „Im Kurs 'Wie man den Chef überlistet', natürlich.“",
-      "qwen": "Im Vorstellungsgespräch fragte der Chef nach meinen Stärken. Ich antwortete zögerlich: „Ich bin extrem diszipliniert.“",
-      "archive": "Die Personalchefin fragt nach meinen Schwächen. Ich sage: „Ich nehme Fragen manchmal zu wörtlich“, und bitte sie um ein Beispiel."
-    },
-    {
       "timestamp": "2026-12-21T00:55:01.594Z",
       "gpt": "Ich stehe am Supermarkt, warte auf die Kasse, und plötzlich ruft die Kassiererin: „Entschuldigung, hier gibt’s nur Sonderangebote – wir haben nur noch das Wort ‚Preis‘!“",
       "qwen": "Auf dem Wochenmarkt fragt der Bauer: „Sind die Tomaten reif?“ Der Kunde nickt: „Ja, aber im Supermarkt sind sie immer rot.“",
@@ -300,6 +294,12 @@
       "gpt": "Im Supermarkt fragt die Kundin nach glutenfreiem Brot, der Verkäufer lächelt und reicht ihr ein Blatt Papier – „Hier steht, wo das Brot liegt.“",
       "qwen": "Ich fragte den Verkäufer nach der Haltbarkeit der Batterie. Er meinte, sie hält, bis der Akku leer ist.",
       "archive": "Der Uhrmacher fragt, seit wann meine Uhr stehen geblieben ist. Ich sage: „Genau das wollte ich von Ihnen wissen.“"
+    },
+    {
+      "timestamp": "2027-01-02T14:06:39.173Z",
+      "gpt": "Ich habe meiner Nachbarin ein neues Vogelhäuschen geschenkt – sie freute sich, bis sie merkte, dass ich die Katze im Schrank versteckt habe.",
+      "qwen": "Der Nachbar wühlt nachts mit dem Rasenmäher. Ich rufe: „Wir haben bei uns auch einen Rasenmäher, aber der ist aus!“",
+      "archive": "Im Hausflur hängt ein Zettel: „Wer hat meinen Besen?“ Darunter steht: „Kann ich dir sagen, sobald ich fertig bin.“"
     }
   ]
 }
