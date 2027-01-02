@@ -2,12 +2,6 @@
   "version": 2,
   "rows": [
     {
-      "timestamp": "2026-12-20T18:37:05.811Z",
-      "gpt": "Ich frage den Kassierer, ob das Brot noch frisch ist, und er meint: „Klar, ich habe es gerade erst aus dem Ofen des Kundenservice gerettet.“",
-      "qwen": "„Haben Sie Regenschirmversicherung?“ „Nee, ist nur der Regenschirm, die Versicherung gibt’s bei der Versicherung.“",
-      "archive": "Im Möbelgeschäft steht „Einfache Selbstmontage“. Als die Kassiererin den Aufbauservice anbietet, bin ich plötzlich sehr offen für Weiterbildung."
-    },
-    {
       "timestamp": "2026-12-20T21:54:53.624Z",
       "gpt": "Im Vorstellungsgespräch fragt der Chef: „Wo sehen Sie sich in fünf Jahren?“ – Ich: „Im Kurs 'Wie man den Chef überlistet', natürlich.“",
       "qwen": "Im Vorstellungsgespräch fragte der Chef nach meinen Stärken. Ich antwortete zögerlich: „Ich bin extrem diszipliniert.“",
@@ -300,6 +294,12 @@
       "gpt": "Der Paketbote klingelt, ich öffne die Tür – er fragt, ob ich das Paket schon bestellt habe. Ich antworte: „Nein, ich habe nur den Klingelton bestellt.“",
       "qwen": "Der Bot fragte: „Wo ist der Empfänger?“ Ich sah aufs Dach: „Da oben, auf der Leiter!“",
       "archive": "Der Paketdienst bietet mir eine Abstellgenehmigung an. Nett, dass ich nachträglich noch zustimmen darf."
+    },
+    {
+      "timestamp": "2027-01-02T06:45:43.063Z",
+      "gpt": "Im Supermarkt fragt die Kundin nach glutenfreiem Brot, der Verkäufer lächelt und reicht ihr ein Blatt Papier – „Hier steht, wo das Brot liegt.“",
+      "qwen": "Ich fragte den Verkäufer nach der Haltbarkeit der Batterie. Er meinte, sie hält, bis der Akku leer ist.",
+      "archive": "Der Uhrmacher fragt, seit wann meine Uhr stehen geblieben ist. Ich sage: „Genau das wollte ich von Ihnen wissen.“"
     }
   ]
 }
